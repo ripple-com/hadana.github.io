@@ -1,3294 +1,1309 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-
-<title>1xBet – Sports Betting, Casino & Live Games</title>
-
-<meta name="description"
-content="Discover sports betting, casino games, live casino and exciting promotions with 1xBet.">
-
-<meta name="keywords"
-content="1xBet, 1xBet betting, 1xBet casino, sports betting, live casino, online betting, 1xBet bonus">
-
-<meta name="robots" content="index, follow">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<link rel="canonical" href="https://www.1xbet-lk-pro.com/">
-
-<meta property="og:title" content="1xBet – Sports Betting & Casino">
-<meta property="og:description"
-content="Sports betting, casino and live games in one place.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.1xbet-lk-pro.com/">
-
-<link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
-<link rel="shortcut icon" href="/favicon/favicon.ico">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
-rel="stylesheet">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-<style>
-
-/* =========================================================
-   THEME VARIABLES
-========================================================= */
-
-:root{
-  --primary:#0b5ed7;
-  --primary-dark:#063b91;
-  --primary-deep:#052b68;
-  --sky:#2f9cf4;
-
-  --page:#f5f9ff;
-  --surface:#ffffff;
-  --surface-soft:#eef6ff;
-
-  --ink:#102a43;
-  --ink-soft:#49657f;
-
-  --line:#d7e7f7;
-
-  --shadow:rgba(5,59,145,.12);
-
-  --nav-bg:rgba(255,255,255,.90);
-  --footer-bg:#052b68;
-
-  --transition:.3s ease;
-}
-
-/* =========================================================
-   DARK THEME
-========================================================= */
-
-body.dark-theme{
-  --primary:#4b9cff;
-  --primary-dark:#1769d5;
-  --primary-deep:#071d3d;
-  --sky:#65b5ff;
-
-  --page:#070b12;
-  --surface:#101722;
-  --surface-soft:#151f2d;
-
-  --ink:#f3f7fc;
-  --ink-soft:#a9b8ca;
-
-  --line:rgba(255,255,255,.10);
-
-  --shadow:rgba(0,0,0,.35);
-
-  --nav-bg:rgba(8,13,21,.88);
-  --footer-bg:#03070d;
-}
-
-/* =========================================================
-   RESET
-========================================================= */
-
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  font-family:"Inter",Arial,sans-serif;
-  color:var(--ink);
-  line-height:1.6;
-
-  min-height:100vh;
-
-  background:
-    radial-gradient(
-      circle at 10% 10%,
-      rgba(47,156,244,.14),
-      transparent 25rem
-    ),
-    radial-gradient(
-      circle at 90% 50%,
-      rgba(11,94,215,.08),
-      transparent 28rem
-    ),
-    linear-gradient(
-      180deg,
-      #ffffff 0%,
-      #f7fbff 50%,
-      #eef6ff 100%
-    );
-
-  transition:
-    background .5s ease,
-    color var(--transition);
-
-  overflow-x:hidden;
-}
-
-body.dark-theme{
-  background:
-    radial-gradient(
-      circle at 10% 10%,
-      rgba(47,156,244,.15),
-      transparent 28rem
-    ),
-    radial-gradient(
-      circle at 90% 55%,
-      rgba(11,94,215,.12),
-      transparent 30rem
-    ),
-    linear-gradient(
-      180deg,
-      #070b12 0%,
-      #0b111a 50%,
-      #07101c 100%
-    );
-}
-
-a{
-  color:inherit;
-  text-decoration:none;
-}
-
-img{
-  max-width:100%;
-  display:block;
-}
-
-button{
-  font-family:inherit;
-}
-
-/* =========================================================
-   ANIMATED BACKGROUND
-========================================================= */
-
-.background-animation{
-  position:fixed;
-  inset:0;
-  z-index:-10;
-  overflow:hidden;
-  pointer-events:none;
-}
-
-/* Moving gradient */
-
-.background-animation::before{
-  content:"";
-  position:absolute;
-  width:900px;
-  height:900px;
-
-  left:-300px;
-  top:-300px;
-
-  border-radius:50%;
-
-  background:
-    radial-gradient(
-      circle,
-      rgba(47,156,244,.18) 0%,
-      rgba(47,156,244,.08) 30%,
-      transparent 70%
-    );
-
-  filter:blur(15px);
-
-  animation:
-    moveGlow 18s ease-in-out infinite alternate;
-}
-
-.background-animation::after{
-  content:"";
-  position:absolute;
-  width:800px;
-  height:800px;
-
-  right:-300px;
-  bottom:-300px;
-
-  border-radius:50%;
-
-  background:
-    radial-gradient(
-      circle,
-      rgba(11,94,215,.14) 0%,
-      rgba(47,156,244,.06) 35%,
-      transparent 70%
-    );
-
-  filter:blur(20px);
-
-  animation:
-    moveGlowReverse 22s ease-in-out infinite alternate;
-}
-
-/* =========================================================
-   FLOATING ORBS
-========================================================= */
-
-.bg-orb{
-  position:absolute;
-
-  border-radius:50%;
-
-  background:
-    radial-gradient(
-      circle at 30% 30%,
-      rgba(255,255,255,.65),
-      rgba(47,156,244,.18),
-      transparent 70%
-    );
-
-  filter:blur(1px);
-
-  opacity:.55;
-
-  animation:
-    floatingOrb 12s ease-in-out infinite;
-}
-
-.bg-orb:nth-child(1){
-  width:90px;
-  height:90px;
-  left:8%;
-  top:22%;
-  animation-duration:15s;
-}
-
-.bg-orb:nth-child(2){
-  width:55px;
-  height:55px;
-  left:72%;
-  top:18%;
-  animation-duration:11s;
-  animation-delay:2s;
-}
-
-.bg-orb:nth-child(3){
-  width:120px;
-  height:120px;
-  left:48%;
-  top:70%;
-  animation-duration:18s;
-  animation-delay:1s;
-}
-
-.bg-orb:nth-child(4){
-  width:45px;
-  height:45px;
-  left:88%;
-  top:75%;
-  animation-duration:10s;
-  animation-delay:3s;
-}
-
-.bg-orb:nth-child(5){
-  width:70px;
-  height:70px;
-  left:28%;
-  top:48%;
-  animation-duration:14s;
-  animation-delay:4s;
-}
-
-/* =========================================================
-   ANIMATED GRID
-========================================================= */
-
-.bg-grid{
-  position:absolute;
-  inset:0;
-
-  background-image:
-    linear-gradient(
-      rgba(47,156,244,.035) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      90deg,
-      rgba(47,156,244,.035) 1px,
-      transparent 1px
-    );
-
-  background-size:55px 55px;
-
-  mask-image:
-    linear-gradient(
-      to bottom,
-      transparent,
-      black 15%,
-      black 80%,
-      transparent
-    );
-
-  animation:gridMove 25s linear infinite;
-}
-
-/* =========================================================
-   BACKGROUND ANIMATIONS
-========================================================= */
-
-@keyframes moveGlow{
-  0%{
-    transform:translate3d(0,0,0) scale(1);
-  }
-
-  50%{
-    transform:translate3d(180px,120px,0) scale(1.15);
-  }
-
-  100%{
-    transform:translate3d(60px,260px,0) scale(.95);
-  }
-}
-
-@keyframes moveGlowReverse{
-  0%{
-    transform:translate3d(0,0,0) scale(1);
-  }
-
-  50%{
-    transform:translate3d(-150px,-100px,0) scale(1.15);
-  }
-
-  100%{
-    transform:translate3d(-60px,-220px,0) scale(.95);
-  }
-}
-
-@keyframes floatingOrb{
-  0%{
-    transform:
-      translate3d(0,0,0)
-      scale(1);
-  }
-
-  25%{
-    transform:
-      translate3d(35px,-45px,0)
-      scale(1.08);
-  }
-
-  50%{
-    transform:
-      translate3d(-25px,-85px,0)
-      scale(.92);
-  }
-
-  75%{
-    transform:
-      translate3d(-55px,-30px,0)
-      scale(1.05);
-  }
-
-  100%{
-    transform:
-      translate3d(0,0,0)
-      scale(1);
-  }
-}
-
-@keyframes gridMove{
-  from{
-    background-position:0 0,0 0;
-  }
-
-  to{
-    background-position:55px 55px,55px 55px;
-  }
-}
-
-/* =========================================================
-   HEADER
-========================================================= */
-
-header{
-  position:sticky;
-  top:0;
-  z-index:1000;
-
-  background:var(--nav-bg);
-
-  backdrop-filter:blur(18px);
-  -webkit-backdrop-filter:blur(18px);
-
-  border-bottom:1px solid var(--line);
-
-  box-shadow:
-    0 5px 24px var(--shadow);
-
-  transition:
-    background var(--transition),
-    border var(--transition);
-}
-
-.nav{
-  max-width:1250px;
-  margin:auto;
-
-  min-height:72px;
-
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-
-  padding:0 20px;
-  gap:25px;
-}
-
-/* =========================================================
-   LOGO
-========================================================= */
-
-.logo{
-  display:flex;
-  align-items:center;
-  gap:9px;
-
-  font-size:25px;
-  font-weight:900;
-
-  letter-spacing:-1px;
-
-  color:var(--primary-deep);
-}
-
-body.dark-theme .logo{
-  color:#fff;
-}
-
-.logo span:last-child{
-  color:var(--primary);
-}
-
-.logo-box{
-  width:38px;
-  height:38px;
-
-  border-radius:9px;
-
-  background:
-    linear-gradient(
-      135deg,
-      var(--primary-dark),
-      var(--primary),
-      var(--sky)
-    );
-
-  display:grid;
-  place-items:center;
-
-  color:#fff;
-
-  box-shadow:
-    0 7px 20px rgba(11,94,215,.22);
-
-  animation:logoPulse 3s ease-in-out infinite;
-}
-
-@keyframes logoPulse{
-  0%,100%{
-    box-shadow:
-      0 7px 20px rgba(11,94,215,.22);
-  }
-
-  50%{
-    box-shadow:
-      0 7px 30px rgba(47,156,244,.45);
-  }
-}
-
-/* =========================================================
-   NAVIGATION
-========================================================= */
-
-.nav-links{
-  display:flex;
-  align-items:center;
-
-  gap:24px;
-
-  list-style:none;
-
-  font-size:14px;
-  font-weight:600;
-}
-
-.nav-links a{
-  color:var(--ink-soft);
-  transition:var(--transition);
-}
-
-.nav-links a:hover{
-  color:var(--primary);
-}
-
-/* =========================================================
-   BUTTONS
-========================================================= */
-
-.nav-actions{
-  display:flex;
-  align-items:center;
-  gap:9px;
-}
-
-.btn{
-  border:0;
-  cursor:pointer;
-
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-
-  gap:8px;
-
-  border-radius:8px;
-
-  padding:11px 18px;
-
-  font-weight:800;
-  font-size:13px;
-
-  transition:var(--transition);
-}
-
-.btn-red{
-  background:
-    linear-gradient(
-      135deg,
-      var(--primary-dark),
-      var(--primary)
-    );
-
-  color:#fff;
-
-  border:1px solid transparent;
-
-  box-shadow:
-    0 8px 22px rgba(11,94,215,.20);
-}
-
-.btn-red:hover{
-  background:
-    linear-gradient(
-      135deg,
-      var(--primary),
-      var(--sky)
-    );
-
-  transform:translateY(-2px);
-
-  box-shadow:
-    0 12px 30px rgba(11,94,215,.30);
-}
-
-.btn-outline{
-  background:var(--surface);
-
-  color:var(--primary-dark);
-
-  border:1px solid var(--primary);
-}
-
-.btn-outline:hover{
-  background:var(--surface-soft);
-  transform:translateY(-2px);
-}
-
-body.dark-theme .btn-outline{
-  color:#fff;
-}
-
-.mobile-menu{
-  display:none;
-
-  background:transparent;
-  color:var(--primary);
-
-  border:0;
-
-  font-size:22px;
-
-  cursor:pointer;
-}
-
-/* =========================================================
-   HERO
-========================================================= */
-
-.hero{
-  min-height:560px;
-
-  position:relative;
-  overflow:hidden;
-
-  display:flex;
-  align-items:center;
-
-  background:
-    radial-gradient(
-      circle at 78% 28%,
-      rgba(47,156,244,.30),
-      transparent 25rem
-    ),
-    linear-gradient(
-      120deg,
-      var(--primary-deep) 0%,
-      var(--primary-dark) 48%,
-      var(--primary) 100%
-    );
-}
-
-.hero::before{
-  content:"";
-
-  position:absolute;
-
-  width:700px;
-  height:700px;
-
-  right:-350px;
-  top:-300px;
-
-  border-radius:50%;
-
-  border:100px solid rgba(255,255,255,.06);
-
-  animation:
-    heroCircle 14s linear infinite;
-}
-
-.hero::after{
-  content:"";
-
-  position:absolute;
-
-  width:500px;
-  height:500px;
-
-  right:-180px;
-  top:-120px;
-
-  border-radius:50%;
-
-  border:70px solid rgba(255,255,255,.10);
-
-  pointer-events:none;
-
-  animation:
-    heroCircleReverse 18s linear infinite;
-}
-
-@keyframes heroCircle{
-  from{
-    transform:rotate(0deg);
-  }
-
-  to{
-    transform:rotate(360deg);
-  }
-}
-
-@keyframes heroCircleReverse{
-  from{
-    transform:rotate(360deg);
-  }
-
-  to{
-    transform:rotate(0deg);
-  }
-}
-
-.hero-content{
-  width:1250px;
-  max-width:100%;
-
-  margin:auto;
-
-  padding:70px 25px;
-
-  position:relative;
-
-  z-index:2;
-}
-
-.hero-with-image{
-  display:grid;
-
-  grid-template-columns:1.05fr .95fr;
-
-  gap:45px;
-
-  align-items:center;
-}
-
-.hero-label{
-  display:inline-flex;
-  align-items:center;
-
-  gap:8px;
-
-  background:rgba(255,255,255,.12);
-
-  border:1px solid rgba(255,255,255,.30);
-
-  color:#fff;
-
-  padding:7px 12px;
-
-  border-radius:100px;
-
-  font-size:12px;
-  font-weight:800;
-
-  margin-bottom:18px;
-
-  backdrop-filter:blur(10px);
-}
-
-.hero h1{
-  max-width:680px;
-
-  font-size:clamp(38px,6vw,68px);
-
-  line-height:1.02;
-
-  letter-spacing:-3px;
-
-  font-weight:900;
-
-  margin-bottom:20px;
-
-  color:#fff;
-}
-
-.hero h1 span{
-  color:#fff;
-}
-
-.hero p{
-  max-width:620px;
-
-  color:rgba(255,255,255,.82);
-
-  font-size:16px;
-
-  margin-bottom:30px;
-}
-
-.hero-buttons{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-}
-
-.hero-stat{
-  display:flex;
-
-  gap:35px;
-
-  margin-top:38px;
-
-  flex-wrap:wrap;
-}
-
-.stat strong{
-  display:block;
-
-  font-size:21px;
-  font-weight:900;
-
-  color:#fff;
-}
-
-.stat small{
-  color:rgba(255,255,255,.70);
-
-  font-size:11px;
-}
-
-/* =========================================================
-   HERO IMAGE
-========================================================= */
-
-.hero-image-panel{
-  position:relative;
-
-  width:100%;
-  max-width:540px;
-
-  margin-left:auto;
-
-  border-radius:18px;
-
-  overflow:hidden;
-
-  background:#fff;
-
-  border:3px solid #fff;
-
-  outline:2px solid rgba(47,156,244,.75);
-
-  box-shadow:
-    0 18px 55px rgba(3,39,90,.30);
-
-  animation:
-    heroImageFloat 6s ease-in-out infinite;
-}
-
-@keyframes heroImageFloat{
-  0%,100%{
-    transform:translateY(0);
-  }
-
-  50%{
-    transform:translateY(-10px);
-  }
-}
-
-.hero-image-panel img{
-  width:100%;
-
-  aspect-ratio:16/11;
-
-  object-fit:cover;
-
-  border-radius:12px;
-}
-
-.image-overlay{
-  position:absolute;
-  inset:0;
-
-  background:
-    linear-gradient(
-      180deg,
-      transparent 60%,
-      rgba(5,43,104,.18)
-    );
-
-  pointer-events:none;
-}
-
-/* =========================================================
-   CATEGORY
-========================================================= */
-
-.category-wrap{
-  background:var(--surface);
-
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-}
-
-.categories{
-  max-width:1250px;
-  margin:auto;
-
-  padding:12px 20px;
-
-  display:grid;
-
-  grid-template-columns:repeat(5,1fr);
-
-  gap:10px;
-}
-
-.category{
-  padding:15px;
-
-  border-radius:9px;
-
-  background:var(--surface-soft);
-
-  border:1px solid var(--line);
-
-  display:flex;
-
-  justify-content:center;
-  align-items:center;
-
-  gap:9px;
-
-  font-size:13px;
-  font-weight:700;
-
-  color:var(--ink-soft);
-
-  transition:var(--transition);
-}
-
-.category:hover,
-.category.active{
-  background:var(--primary);
-
-  border-color:var(--primary);
-
-  color:#fff;
-
-  transform:translateY(-2px);
-}
-
-/* =========================================================
-   MAIN
-========================================================= */
-
-main{
-  max-width:1250px;
-
-  margin:auto;
-
-  padding:60px 20px;
-}
-
-.section-head{
-  display:flex;
-
-  justify-content:space-between;
-
-  align-items:end;
-
-  margin-bottom:22px;
-
-  gap:15px;
-}
-
-.section-head h2{
-  font-size:26px;
-
-  font-weight:900;
-
-  letter-spacing:-.7px;
-
-  color:var(--primary-deep);
-}
-
-body.dark-theme .section-head h2{
-  color:#fff;
-}
-
-.section-head p{
-  color:var(--ink-soft);
-
-  font-size:13px;
-
-  margin-top:4px;
-}
-
-.view-all{
-  color:var(--primary);
-
-  font-size:13px;
-  font-weight:700;
-
-  white-space:nowrap;
-}
-
-/* =========================================================
-   CARDS
-========================================================= */
-
-.cards{
-  display:grid;
-
-  grid-template-columns:repeat(4,1fr);
-
-  gap:16px;
-
-  margin-bottom:55px;
-}
-
-.game-card{
-  position:relative;
-
-  overflow:hidden;
-
-  border-radius:13px;
-
-  background:var(--surface);
-
-  border:1px solid var(--line);
-
-  box-shadow:
-    0 8px 25px var(--shadow);
-
-  transition:var(--transition);
-}
-
-.game-card:hover{
-  transform:translateY(-5px);
-
-  border-color:var(--primary);
-
-  box-shadow:
-    0 14px 34px rgba(11,94,215,.16);
-}
-
-.game-art{
-  aspect-ratio:4/3;
-
-  position:relative;
-
-  overflow:hidden;
-
-  background:
-    linear-gradient(
-      145deg,
-      #f7fbff,
-      #e7f3ff
-    );
-}
-
-body.dark-theme .game-art{
-  background:
-    linear-gradient(
-      145deg,
-      #182334,
-      #0d141e
-    );
-}
-
-.game-art img{
-  width:100%;
-  height:100%;
-
-  object-fit:cover;
-
-  transition:transform .3s ease;
-}
-
-.game-card:hover .game-art img{
-  transform:scale(1.05);
-}
-
-.game-info{
-  padding:12px 13px;
-}
-
-.game-info strong{
-  font-size:14px;
-  color:var(--ink);
-}
-
-.game-info small{
-  display:block;
-
-  color:var(--ink-soft);
-
-  font-size:11px;
-
-  margin-top:3px;
-}
-
-.badge{
-  position:absolute;
-
-  left:10px;
-  top:10px;
-
-  z-index:3;
-
-  background:var(--primary);
-
-  color:#fff;
-
-  padding:4px 8px;
-
-  border-radius:5px;
-
-  font-size:9px;
-  font-weight:900;
-
-  text-transform:uppercase;
-}
-
-/* =========================================================
-   PROMOTIONS
-========================================================= */
-
-.promos{
-  display:grid;
-
-  grid-template-columns:1.4fr .8fr .8fr;
-
-  gap:15px;
-
-  margin-bottom:60px;
-}
-
-.promo-card{
-  min-height:190px;
-
-  padding:28px;
-
-  border-radius:15px;
-
-  overflow:hidden;
-
-  position:relative;
-
-  border:1px solid var(--line);
-
-  background:
-    linear-gradient(
-      145deg,
-      var(--surface),
-      var(--surface-soft)
-    );
-
-  box-shadow:
-    0 8px 25px var(--shadow);
-
-  transition:transform .3s ease;
-}
-
-.promo-card:hover{
-  transform:translateY(-4px);
-}
-
-.promo-card i.big-icon{
-  position:absolute;
-
-  right:20px;
-  bottom:15px;
-
-  font-size:85px;
-
-  color:var(--primary);
-
-  opacity:.09;
-}
-
-.promo-card small{
-  color:var(--primary);
-
-  font-weight:800;
-
-  font-size:11px;
-
-  text-transform:uppercase;
-}
-
-.promo-card h3{
-  margin:7px 0 8px;
-
-  font-size:22px;
-
-  line-height:1.2;
-
-  color:var(--ink);
-}
-
-.promo-card p{
-  color:var(--ink-soft);
-
-  font-size:12px;
-
-  max-width:390px;
-}
-
-.promo-card .btn{
-  margin-top:18px;
-}
-
-/* =========================================================
-   FEATURES
-========================================================= */
-
-.features{
-  display:grid;
-
-  grid-template-columns:repeat(4,1fr);
-
-  gap:14px;
-
-  margin-bottom:65px;
-}
-
-.feature{
-  background:var(--surface);
-
-  border:1px solid var(--line);
-
-  border-radius:13px;
-
-  padding:22px;
-
-  box-shadow:
-    0 8px 25px var(--shadow);
-
-  transition:transform .3s ease;
-}
-
-.feature:hover{
-  transform:translateY(-4px);
-}
-
-.feature-icon{
-  width:42px;
-  height:42px;
-
-  display:grid;
-  place-items:center;
-
-  border-radius:9px;
-
-  background:var(--surface-soft);
-
-  color:var(--primary);
-
-  margin-bottom:14px;
-}
-
-.feature h3{
-  font-size:14px;
-
-  margin-bottom:7px;
-
-  color:var(--ink);
-}
-
-.feature p{
-  color:var(--ink-soft);
-
-  font-size:12px;
-}
-
-/* =========================================================
-   STEPS
-========================================================= */
-
-.steps{
-  display:grid;
-
-  grid-template-columns:repeat(3,1fr);
-
-  gap:15px;
-
-  margin-bottom:65px;
-}
-
-.step{
-  padding:25px;
-
-  border-radius:13px;
-
-  background:var(--surface);
-
-  border:1px solid var(--line);
-
-  box-shadow:
-    0 8px 25px var(--shadow);
-}
-
-.step-number{
-  width:34px;
-  height:34px;
-
-  border-radius:50%;
-
-  display:grid;
-  place-items:center;
-
-  background:
-    linear-gradient(
-      135deg,
-      var(--primary-dark),
-      var(--primary)
-    );
-
-  color:#fff;
-
-  font-size:13px;
-  font-weight:900;
-
-  margin-bottom:15px;
-}
-
-.step h3{
-  font-size:15px;
-
-  margin-bottom:6px;
-
-  color:var(--ink);
-}
-
-.step p{
-  color:var(--ink-soft);
-
-  font-size:12px;
-}
-
-/* =========================================================
-   FAQ
-========================================================= */
-
-.faq{
-  max-width:900px;
-
-  margin:0 auto 70px;
-}
-
-.faq-item{
-  border-bottom:1px solid var(--line);
-}
-
-.faq-question{
-  width:100%;
-
-  background:transparent;
-
-  color:var(--ink);
-
-  border:0;
-
-  padding:20px 0;
-
-  display:flex;
-
-  justify-content:space-between;
-
-  align-items:center;
-
-  cursor:pointer;
-
-  text-align:left;
-
-  font-size:14px;
-
-  font-weight:700;
-}
-
-.faq-question i{
-  color:var(--primary);
-
-  transition:.25s;
-}
-
-.faq-answer{
-  max-height:0;
-
-  overflow:hidden;
-
-  transition:max-height .3s ease;
-
-  color:var(--ink-soft);
-
-  font-size:13px;
-}
-
-.faq-answer p{
-  padding-bottom:20px;
-}
-
-.faq-item.open .faq-answer{
-  max-height:150px;
-}
-
-.faq-item.open .faq-question i{
-  transform:rotate(180deg);
-}
-
-/* =========================================================
-   CTA
-========================================================= */
-
-.cta{
-  border-radius:18px;
-
-  padding:45px 25px;
-
-  text-align:center;
-
-  background:
-    linear-gradient(
-      135deg,
-      var(--primary-deep),
-      var(--primary-dark),
-      var(--primary)
-    );
-
-  border:1px solid rgba(255,255,255,.18);
-
-  margin-bottom:70px;
-
-  box-shadow:
-    0 15px 40px rgba(5,59,145,.20);
-
-  position:relative;
-  overflow:hidden;
-}
-
-.cta::before{
-  content:"";
-
-  position:absolute;
-
-  width:250px;
-  height:250px;
-
-  border-radius:50%;
-
-  background:rgba(255,255,255,.08);
-
-  left:-100px;
-  top:-120px;
-
-  animation:ctaFloat 8s ease-in-out infinite;
-}
-
-@keyframes ctaFloat{
-  50%{
-    transform:translate(120px,100px);
-  }
-}
-
-.cta h2{
-  position:relative;
-  z-index:2;
-
-  font-size:30px;
-
-  font-weight:900;
-
-  margin-bottom:9px;
-
-  color:#fff;
-}
-
-.cta p{
-  position:relative;
-  z-index:2;
-
-  color:rgba(255,255,255,.78);
-
-  max-width:600px;
-
-  margin:auto;
-
-  font-size:13px;
-}
-
-.cta .btn{
-  position:relative;
-  z-index:2;
-
-  margin-top:23px;
-}
-
-/* =========================================================
-   FOOTER
-========================================================= */
-
-footer{
-  background:var(--footer-bg);
-
-  border-top:3px solid var(--sky);
-
-  color:#fff;
-}
-
-.footer-inner{
-  max-width:1250px;
-
-  margin:auto;
-
-  padding:45px 20px 25px;
-}
-
-.footer-top{
-  display:grid;
-
-  grid-template-columns:1.6fr repeat(3,1fr);
-
-  gap:35px;
-
-  padding-bottom:35px;
-}
-
-.footer-brand p{
-  color:rgba(255,255,255,.70);
-
-  font-size:12px;
-
-  max-width:350px;
-
-  margin-top:14px;
-}
-
-.footer-col h4{
-  font-size:13px;
-
-  margin-bottom:13px;
-
-  color:#fff;
-}
-
-.footer-col a{
-  display:block;
-
-  color:rgba(255,255,255,.68);
-
-  font-size:12px;
-
-  margin-bottom:9px;
-}
-
-.footer-col a:hover{
-  color:#fff;
-}
-
-.footer-bottom{
-  padding-top:20px;
-
-  border-top:1px solid rgba(255,255,255,.10);
-
-  color:rgba(255,255,255,.50);
-
-  font-size:11px;
-
-  display:flex;
-
-  justify-content:space-between;
-
-  gap:15px;
-
-  flex-wrap:wrap;
-}
-
-/* =========================================================
-   THEME POPUP
-========================================================= */
-
-.theme-popup{
-  position:fixed;
-
-  right:18px;
-  bottom:85px;
-
-  z-index:3000;
-
-  width:190px;
-
-  padding:12px;
-
-  background:var(--surface);
-
-  border:1px solid var(--line);
-
-  border-radius:14px;
-
-  box-shadow:
-    0 15px 45px var(--shadow);
-
-  opacity:0;
-  visibility:hidden;
-
-  transform:
-    translateY(15px)
-    scale(.96);
-
-  transition:
-    opacity .25s ease,
-    transform .25s ease,
-    visibility .25s ease;
-}
-
-.theme-popup.show{
-  opacity:1;
-  visibility:visible;
-
-  transform:
-    translateY(0)
-    scale(1);
-}
-
-.theme-popup-title{
-  display:flex;
-  align-items:center;
-
-  gap:8px;
-
-  font-size:12px;
-  font-weight:800;
-
-  color:var(--ink);
-
-  margin-bottom:9px;
-}
-
-.theme-popup-title i{
-  color:var(--primary);
-}
-
-.theme-options{
-  display:grid;
-
-  grid-template-columns:1fr 1fr;
-
-  gap:7px;
-}
-
-.theme-option{
-  border:1px solid var(--line);
-
-  background:var(--surface-soft);
-
-  color:var(--ink-soft);
-
-  border-radius:9px;
-
-  padding:9px 6px;
-
-  cursor:pointer;
-
-  font-size:11px;
-  font-weight:700;
-
-  display:flex;
-  align-items:center;
-  justify-content:center;
-
-  gap:6px;
-
-  transition:.2s;
-}
-
-.theme-option:hover{
-  border-color:var(--primary);
-
-  color:var(--primary);
-}
-
-.theme-option.active{
-  background:var(--primary);
-
-  border-color:var(--primary);
-
-  color:#fff;
-}
-
-/* =========================================================
-   THEME FLOAT BUTTON
-========================================================= */
-
-.theme-float{
-  position:fixed;
-
-  right:18px;
-  bottom:20px;
-
-  z-index:3001;
-
-  width:48px;
-  height:48px;
-
-  border-radius:50%;
-
-  border:1px solid var(--line);
-
-  background:var(--surface);
-
-  color:var(--primary);
-
-  box-shadow:
-    0 8px 25px var(--shadow);
-
-  cursor:pointer;
-
-  display:grid;
-  place-items:center;
-
-  font-size:18px;
-
-  transition:
-    transform .25s ease,
-    background .25s ease;
-}
-
-.theme-float:hover{
-  transform:
-    translateY(-3px)
-    rotate(10deg);
-
-  background:var(--surface-soft);
-}
-
-/* =========================================================
-   MOBILE BOTTOM NAV
-========================================================= */
-
-.mobile-nav{
-  display:none;
-
-  position:fixed;
-
-  bottom:0;
-  left:0;
-  right:0;
-
-  z-index:2000;
-
-  background:var(--surface);
-
-  border-top:1px solid var(--line);
-
-  box-shadow:
-    0 -8px 25px var(--shadow);
-
-  padding:
-    8px
-    5px
-    calc(8px + env(safe-area-inset-bottom));
-}
-
-.mobile-nav a{
-  flex:1;
-
-  text-align:center;
-
-  color:var(--ink-soft);
-
-  font-size:10px;
-
-  font-weight:600;
-}
-
-.mobile-nav i{
-  display:block;
-
-  font-size:17px;
-
-  margin-bottom:4px;
-}
-
-.mobile-nav a.active{
-  color:var(--primary);
-}
-
-/* =========================================================
-   RESPONSIVE
-========================================================= */
-
-@media(max-width:1000px){
-
-  .nav-links{
-    gap:12px;
-  }
-
-  .cards{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .features{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .promos{
-    grid-template-columns:1fr 1fr;
-  }
-
-  .promo-card:first-child{
-    grid-column:span 2;
-  }
-
-  .footer-top{
-    grid-template-columns:1fr 1fr;
-  }
-}
-
-@media(max-width:900px){
-
-  .hero-with-image{
-    grid-template-columns:1fr;
-
-    gap:30px;
-  }
-
-  .hero-image-panel{
-    margin:0 auto;
-
-    max-width:650px;
-  }
-}
-
-@media(max-width:760px){
-
-  .nav{
-    min-height:62px;
-  }
-
-  .nav-links{
-    display:none;
-  }
-
-  .mobile-menu{
-    display:block;
-  }
-
-  .nav-actions .btn-outline{
-    display:none;
-  }
-
-  .nav-actions .btn-red{
-    padding:9px 12px;
-    font-size:11px;
-  }
-
-  .hero{
-    min-height:auto;
-  }
-
-  .hero-content{
-    padding:50px 20px;
-  }
-
-  .hero h1{
-    letter-spacing:-2px;
-  }
-
-  .hero p{
-    font-size:14px;
-  }
-
-  .categories{
-    display:flex;
-
-    overflow-x:auto;
-
-    padding:10px 15px;
-  }
-
-  .category{
-    min-width:125px;
-  }
-
-  main{
-    padding:45px 15px;
-  }
-
-  .section-head h2{
-    font-size:21px;
-  }
-
-  .cards{
-    grid-template-columns:repeat(2,1fr);
-
-    gap:10px;
-  }
-
-  .promos{
-    grid-template-columns:1fr;
-  }
-
-  .promo-card:first-child{
-    grid-column:auto;
-  }
-
-  .features,
-  .steps{
-    grid-template-columns:1fr;
-  }
-
-  .footer-top{
-    grid-template-columns:1fr 1fr;
-  }
-
-  .mobile-nav{
-    display:flex;
-  }
-
-  body{
-    padding-bottom:65px;
-  }
-
-  .theme-float{
-    bottom:78px;
-    right:15px;
-  }
-
-  .theme-popup{
-    right:15px;
-    bottom:135px;
-  }
-
-  /* Reduce animation slightly on mobile */
-  .bg-orb{
-    opacity:.35;
-  }
-}
-
-@media(max-width:450px){
-
-  .cards{
-    grid-template-columns:1fr 1fr;
-  }
-
-  .hero-buttons .btn{
-    width:100%;
-  }
-
-  .footer-top{
-    grid-template-columns:1fr;
-  }
-
-  .hero-stat{
-    gap:20px;
-  }
-
-  .theme-popup{
-    width:180px;
-  }
-}
-
-/* =========================================================
-   REDUCE MOTION ACCESSIBILITY
-========================================================= */
-
-@media(prefers-reduced-motion:reduce){
-
-  *,
-  *::before,
-  *::after{
-    animation-duration:.01ms !important;
-    animation-iteration-count:1 !important;
-    scroll-behavior:auto !important;
-    transition-duration:.01ms !important;
-  }
-}
-
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <title>FXBET MOB CASH — Master Panel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box} html,body{margin:0;min-height:100%;font-family:'Outfit',sans-serif;background:#f1f5f9;color:#0f172a}
+    .field{width:100%;border:1px solid #cbd5e1;border-radius:12px;padding:11px 13px;background:#f8fafc;outline:none;font-size:13px}
+    .field:focus{border-color:#2563eb;box-shadow:0 0 0 3px #2563eb18}
+    .btn{border-radius:11px;padding:10px 14px;font-size:12px;font-weight:800;transition:.15s;cursor:pointer}
+    .btn:disabled{opacity:.55;cursor:not-allowed}
+    .card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;box-shadow:0 2px 8px #0f172a08}
+    .side-nav-btn{width:100%;display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:13px;font-size:13px;font-weight:800;color:#cbd5e1;transition:.15s;text-align:left;cursor:pointer}
+    .side-nav-btn:hover{background:#1e293b;color:#fff}
+    .side-nav-btn.active{background:#2563eb;color:#fff;box-shadow:0 6px 18px #2563eb35}
+    .table-wrap{overflow-x:auto} table{width:100%;border-collapse:collapse;min-width:780px} th,td{padding:12px 13px;text-align:left;border-bottom:1px solid #f1f5f9;font-size:12px} th{color:#64748b;font-weight:800;background:#f8fafc} td{color:#334155}
+    .pill{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;font-size:10px;font-weight:800}
+    .hidden{display:none!important}
+  </style>
 </head>
-
 <body>
-
-<!-- =====================================================
-     ANIMATED BACKGROUND
-===================================================== -->
-
-<div class="background-animation" aria-hidden="true">
-
-  <div class="bg-grid"></div>
-
-  <div class="bg-orb"></div>
-  <div class="bg-orb"></div>
-  <div class="bg-orb"></div>
-  <div class="bg-orb"></div>
-  <div class="bg-orb"></div>
-
-</div>
-
-
-<!-- =====================================================
-     HEADER
-===================================================== -->
-
-<header>
-
-<nav class="nav">
-
-<a href="#" class="logo">
-
-<span class="logo-box">
-<i class="fa-solid fa-bolt"></i>
-</span>
-
-<span>1xBet</span>
-
-</a>
-
-<ul class="nav-links">
-
-<li><a href="#sports">Sports</a></li>
-<li><a href="#casino">Casino</a></li>
-<li><a href="#live">Live</a></li>
-<li><a href="#bonuses">Bonuses</a></li>
-<li><a href="#faq">FAQ</a></li>
-
-</ul>
-
-<div class="nav-actions">
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored"
-class="btn btn-outline">
-
-<i class="fa-solid fa-right-to-bracket"></i>
-Login
-
-</a>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored"
-class="btn btn-red">
-
-Register
-
-</a>
-
-<button
-class="mobile-menu"
-onclick="toggleMenu()"
-aria-label="Open menu">
-
-<i class="fa-solid fa-bars"></i>
-
-</button>
-
-</div>
-
-</nav>
-
-</header>
-
-
-<!-- =====================================================
-     HERO
-===================================================== -->
-
-<section class="hero">
-
-<div class="hero-content hero-with-image">
-
-<div class="hero-copy">
-
-<div class="hero-label">
-
-<i class="fa-solid fa-circle-check"></i>
-
-SPORTS • CASINO • LIVE GAMES
-
-</div>
-
-<h1>
-Your world of
-<span>sports & gaming.</span>
-</h1>
-
-<p>
-Explore sports betting, casino games and live entertainment
-with a modern experience designed for players around the world.
-</p>
-
-<div class="hero-buttons">
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored"
-class="btn btn-red">
-
-<i class="fa-solid fa-user-plus"></i>
-
-Create Account
-
-</a>
-
-<a href="#casino"
-class="btn btn-outline">
-
-<i class="fa-solid fa-gamepad"></i>
-
-Explore Games
-
-</a>
-
-</div>
-
-<div class="hero-stat">
-
-<div class="stat">
-<strong>24/7</strong>
-<small>Platform Access</small>
-</div>
-
-<div class="stat">
-<strong>Sports</strong>
-<small>Multiple Markets</small>
-</div>
-
-<div class="stat">
-<strong>Casino</strong>
-<small>Popular Games</small>
-</div>
-
-</div>
-
-</div>
-
-
-<div class="hero-image-panel">
-
-<img
-src="images/hero-home.webp"
-alt="1xBet registration and platform guide"
-width="480"
-height="330"
-loading="eager"
-fetchpriority="high"
-decoding="async">
-
-<div class="image-overlay"></div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- =====================================================
-     CATEGORY BAR
-===================================================== -->
-
-<div class="category-wrap">
-
-<div class="categories">
-
-<a href="#sports" class="category active">
-<i class="fa-solid fa-futbol"></i>
-Sports
-</a>
-
-<a href="#live" class="category">
-<i class="fa-solid fa-tower-broadcast"></i>
-Live
-</a>
-
-<a href="#casino" class="category">
-<i class="fa-solid fa-dice"></i>
-Casino
-</a>
-
-<a href="#games" class="category">
-<i class="fa-solid fa-gamepad"></i>
-Games
-</a>
-
-<a href="#bonuses" class="category">
-<i class="fa-solid fa-gift"></i>
-Bonuses
-</a>
-
-</div>
-
-</div>
-
-
-<!-- =====================================================
-     MAIN
-===================================================== -->
-
-<main>
-
-<!-- SPORTS -->
-
-<section id="sports">
-
-<div class="section-head">
-
-<div>
-
-<h2>Popular Sports</h2>
-
-<p>
-Explore popular sports and betting categories.
-</p>
-
-</div>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored"
-class="view-all">
-
-View all
-<i class="fa-solid fa-arrow-right"></i>
-
-</a>
-
-</div>
-
-
-<div class="cards">
-
-<div class="game-card">
-
-<span class="badge">Popular</span>
-
-<div class="game-art">
-
-<img
-src="images/sport-football.webp"
-alt="Football and Soccer Betting Markets"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="game-info">
-
-<strong>Football</strong>
-
-<small>
-International competitions
-</small>
-
-</div>
-
-</div>
-
-
-<div class="game-card">
-
-<div class="game-art">
-
-<img
-src="images/sport-cricket.webp"
-alt="Cricket Betting and Odds"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="game-info">
-
-<strong>Cricket</strong>
-
-<small>
-Major cricket events
-</small>
-
-</div>
-
-</div>
-
-
-<div class="game-card">
-
-<div class="game-art">
-
-<img
-src="images/sport-basketball.webp"
-alt="Basketball Sports Betting"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="game-info">
-
-<strong>Basketball</strong>
-
-<small>
-Top competitions
-</small>
-
-</div>
-
-</div>
-
-
-<div class="game-card">
-
-<div class="game-art">
-
-<img
-src="images/sport-tennis.webp"
-alt="Tennis Matches Live Betting Odds"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="game-info">
-
-<strong>Tennis</strong>
-
-<small>
-Major tournaments
-</small>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- PROMOTIONS -->
-
-<section id="bonuses">
-
-<div class="section-head">
-
-<div>
-
-<h2>Special Promotions</h2>
-
-<p>
-Check the latest available offers.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="promos">
-
-<div class="promo-card">
-
-<i class="fa-solid fa-gift big-icon"></i>
-
-<small>Welcome Offer</small>
-
-<h3>
-Start with a special welcome promotion
-</h3>
-
-<p>
-Register through the official platform and check
-the current promotion available for your region.
-</p>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored"
-class="btn btn-red">
-
-<i class="fa-solid fa-arrow-up-right-from-square"></i>
-
-Check Offer
-
-</a>
-
-</div>
-
-
-<div class="promo-card">
-
-<i class="fa-solid fa-percent big-icon"></i>
-
-<small>Bonus</small>
-
-<h3>
-Exclusive Offers
-</h3>
-
-<p>
-Explore current bonuses and promotional campaigns.
-</p>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored"
-class="btn btn-outline">
-
-Explore
-
-</a>
-
-</div>
-
-
-<div class="promo-card">
-
-<i class="fa-solid fa-fire big-icon"></i>
-
-<small>Popular</small>
-
-<h3>
-Trending Games
-</h3>
-
-<p>
-Discover popular casino and entertainment games.
-</p>
-
-<a href="#casino"
-class="btn btn-outline">
-
-View Games
-
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- CASINO -->
-
-<section id="casino">
-
-<div class="section-head">
-
-<div>
-
-<h2>Casino & Games</h2>
-
-<p>
-Discover different types of casino entertainment.
-</p>
-
-</div>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored"
-class="view-all">
-
-Explore
-<i class="fa-solid fa-arrow-right"></i>
-
-</a>
-
-</div>
-
-
-<div class="cards">
-
-<div class="game-card">
-
-<span class="badge">Hot</span>
-
-<div class="game-art">
-
-<img
-src="images/aviator.webp"
-alt="Aviator crash game"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="game-info">
-
-<strong>Aviator</strong>
-
-<small>
-Popular crash game
-</small>
-
-</div>
-
-</div>
-
-
-<div class="game-card">
-
-<div class="game-art">
-
-<img
-src="images/plinko-x.webp"
-alt="Plinko X game"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="game-info">
-
-<strong>Plinko X</strong>
-
-<small>
-Popular instant game
-</small>
-
-</div>
-
-</div>
-
-
-<div class="game-card" id="live">
-
-<div class="game-art">
-
-<img
-src="images/roulette.webp"
-alt="Roulette casino game"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="game-info">
-
-<strong>Roulette</strong>
-
-<small>
-Classic casino game
-</small>
-
-</div>
-
-</div>
-
-
-<div class="game-card" id="games">
-
-<div class="game-art">
-
-<img
-src="images/royalty-olympus.webp"
-alt="Royalty of Olympus slot"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="game-info">
-
-<strong>Royalty of Olympus</strong>
-
-<small>
-Popular slot game
-</small>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- FEATURES -->
-
-<section>
-
-<div class="section-head">
-
-<div>
-
-<h2>Why Choose This Platform?</h2>
-
-<p>
-A simple and modern gaming experience.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="features">
-
-<div class="feature">
-
-<div class="feature-icon">
-<i class="fa-solid fa-mobile-screen-button"></i>
-</div>
-
-<h3>Mobile Friendly</h3>
-
-<p>
-Designed to work smoothly across smartphones,
-tablets and desktop devices.
-</p>
-
-</div>
-
-
-<div class="feature">
-
-<div class="feature-icon">
-<i class="fa-solid fa-bolt"></i>
-</div>
-
-<h3>Fast Experience</h3>
-
-<p>
-Lightweight layout with a clean interface
-and smooth navigation.
-</p>
-
-</div>
-
-
-<div class="feature">
-
-<div class="feature-icon">
-<i class="fa-solid fa-shield-halved"></i>
-</div>
-
-<h3>Secure Access</h3>
-
-<p>
-Use the official registration destination
-for account access and platform information.
-</p>
-
-</div>
-
-
-<div class="feature">
-
-<div class="feature-icon">
-<i class="fa-solid fa-headset"></i>
-</div>
-
-<h3>Support</h3>
-
-<p>
-Access available support resources through
-the official platform.
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- HOW IT WORKS -->
-
-<section>
-
-<div class="section-head">
-
-<div>
-
-<h2>How to Get Started</h2>
-
-<p>
-Three simple steps to access the platform.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="steps">
-
-<div class="step">
-
-<div class="step-number">
-01
-</div>
-
-<h3>
-Open the Platform
-</h3>
-
-<p>
-Click the registration button and visit
-the official destination.
-</p>
-
-</div>
-
-
-<div class="step">
-
-<div class="step-number">
-02
-</div>
-
-<h3>
-Create Your Account
-</h3>
-
-<p>
-Follow the registration process shown
-on the official platform.
-</p>
-
-</div>
-
-
-<div class="step">
-
-<div class="step-number">
-03
-</div>
-
-<h3>
-Explore
-</h3>
-
-<p>
-Explore the available sports, games,
-promotions and other features.
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- CTA -->
-
-<section class="cta">
-
-<h2>
-Ready to Explore?
-</h2>
-
-<p>
-Visit the official destination to check
-registration, promotions and available games.
-</p>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored"
-class="btn btn-red">
-
-<i class="fa-solid fa-arrow-right"></i>
-
-Visit Now
-
-</a>
-
-</section>
-
-
-<!-- FAQ -->
-
-<section id="faq" class="faq">
-
-<div class="section-head">
-
-<div>
-
-<h2>
-Frequently Asked Questions
-</h2>
-
-<p>
-Common questions about the platform.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-
-What can I find on this website?
-
-<i class="fa-solid fa-chevron-down"></i>
-
-</button>
-
-<div class="faq-answer">
-
-<p>
-This website provides information about sports,
-casino games, promotions and related platform features.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-
-Is the website mobile friendly?
-
-<i class="fa-solid fa-chevron-down"></i>
-
-</button>
-
-<div class="faq-answer">
-
-<p>
-Yes. The layout is responsive and designed
-for smartphones, tablets and desktop screens.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-
-Where can I register?
-
-<i class="fa-solid fa-chevron-down"></i>
-
-</button>
-
-<div class="faq-answer">
-
-<p>
-Use the registration buttons on this page to
-visit the configured official destination.
-</p>
-
-</div>
-
-</div>
-
-
-<div class="faq-item">
-
-<button class="faq-question">
-
-Where can I check promotions?
-
-<i class="fa-solid fa-chevron-down"></i>
-
-</button>
-
-<div class="faq-answer">
-
-<p>
-Current promotional information can be checked
-through the configured destination.
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-</main>
-
-
-<!-- =====================================================
-     FOOTER
-===================================================== -->
-
-<footer>
-
-<div class="footer-inner">
-
-<div class="footer-top">
-
-<div class="footer-brand">
-
-<a href="#" class="logo">
-
-<span class="logo-box">
-<i class="fa-solid fa-bolt"></i>
-</span>
-
-<span>1xBet</span>
-
-</a>
-
-<p>
-Information website covering sports betting,
-casino entertainment, promotions and related features.
-</p>
-
-</div>
-
-
-<div class="footer-col">
-
-<h4>Explore</h4>
-
-<a href="#sports">Sports</a>
-<a href="#casino">Casino</a>
-<a href="#live">Live</a>
-<a href="#bonuses">Bonuses</a>
-
-</div>
-
-
-<div class="footer-col">
-
-<h4>Information</h4>
-
-<a href="#faq">FAQ</a>
-<a href="#">Privacy Policy</a>
-<a href="#">Terms</a>
-
-</div>
-
-
-<div class="footer-col">
-
-<h4>Account</h4>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored">
-
-Register
-
-</a>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored">
-
-Login
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="footer-bottom">
-
-<span>
-© 2026 1xBet. All rights reserved.
-</span>
-
-<span>
-Please check local laws and regulations before using
-betting or gaming services.
-</span>
-
-</div>
-
-</div>
-
-</footer>
-
-
-<!-- =====================================================
-     MOBILE NAV
-===================================================== -->
-
-<div class="mobile-nav">
-
-<a href="#" class="active">
-
-<i class="fa-solid fa-house"></i>
-
-Home
-
-</a>
-
-<a href="#sports">
-
-<i class="fa-solid fa-futbol"></i>
-
-Sports
-
-</a>
-
-<a href="#casino">
-
-<i class="fa-solid fa-dice"></i>
-
-Casino
-
-</a>
-
-<a href="#bonuses">
-
-<i class="fa-solid fa-gift"></i>
-
-Bonus
-
-</a>
-
-<a href="AFFILIATE_LINK"
-target="_blank"
-rel="nofollow sponsored">
-
-<i class="fa-solid fa-user"></i>
-
-Account
-
-</a>
-
-</div>
-
-
-<!-- =====================================================
-     THEME POPUP
-===================================================== -->
-
-<div class="theme-popup" id="themePopup">
-
-<div class="theme-popup-title">
-
-<i class="fa-solid fa-palette"></i>
-
-Appearance
-
-</div>
-
-<div class="theme-options">
-
-<button
-class="theme-option"
-id="lightThemeBtn"
-onclick="setTheme('light')">
-
-<i class="fa-solid fa-sun"></i>
-
-Light
-
-</button>
-
-<button
-class="theme-option"
-id="darkThemeBtn"
-onclick="setTheme('dark')">
-
-<i class="fa-solid fa-moon"></i>
-
-Dark
-
-</button>
-
-</div>
-
-</div>
-
-
-<!-- =====================================================
-     THEME FLOAT BUTTON
-===================================================== -->
-
-<button
-class="theme-float"
-id="themeFloat"
-onclick="toggleThemePopup()"
-aria-label="Change theme"
-title="Change theme">
-
-<i class="fa-solid fa-palette"></i>
-
-</button>
-
-
-<!-- =====================================================
-     JAVASCRIPT
-===================================================== -->
-
-<script>
-
-/* =====================================================
-   FAQ
-===================================================== */
-
-document
-.querySelectorAll(".faq-question")
-.forEach(function(button){
-
-  button.addEventListener("click",function(){
-
-    const item=this.parentElement;
-
-    document
-    .querySelectorAll(".faq-item")
-    .forEach(function(other){
-
-      if(other!==item){
-        other.classList.remove("open");
-      }
-
-    });
-
-    item.classList.toggle("open");
-
-  });
-
-});
-
-
-/* =====================================================
-   MOBILE MENU
-===================================================== */
-
-function toggleMenu(){
-
-  const links=document.querySelector(".nav-links");
-
-  if(links.style.display==="flex"){
-
-    links.style.display="none";
-
-  }else{
-
-    links.style.position="absolute";
-
-    links.style.top="62px";
-
-    links.style.left="0";
-
-    links.style.right="0";
-
-    links.style.background="var(--surface)";
-
-    links.style.padding="20px";
-
-    links.style.flexDirection="column";
-
-    links.style.alignItems="flex-start";
-
-    links.style.display="flex";
-
-  }
-
-}
-
-
-/* =====================================================
-   THEME POPUP
-===================================================== */
-
-function toggleThemePopup(){
-
-  const popup=document.getElementById("themePopup");
-
-  popup.classList.toggle("show");
-
-}
-
-
-/* =====================================================
-   SET THEME
-===================================================== */
-
-function setTheme(theme){
-
-  const body=document.body;
-
-  const lightButton=
-    document.getElementById("lightThemeBtn");
-
-  const darkButton=
-    document.getElementById("darkThemeBtn");
-
-  if(theme==="dark"){
-
-    body.classList.add("dark-theme");
-
-    localStorage.setItem(
-      "site-theme",
-      "dark"
-    );
-
-    darkButton.classList.add("active");
-
-    lightButton.classList.remove("active");
-
-  }else{
-
-    body.classList.remove("dark-theme");
-
-    localStorage.setItem(
-      "site-theme",
-      "light"
-    );
-
-    lightButton.classList.add("active");
-
-    darkButton.classList.remove("active");
-
-  }
-
-}
-
-
-/* =====================================================
-   LOAD SAVED THEME
-===================================================== */
-
-document.addEventListener(
-"DOMContentLoaded",
-function(){
-
-  const savedTheme=
-    localStorage.getItem("site-theme");
-
-  if(savedTheme==="dark"){
-
-    setTheme("dark");
-
-  }else{
-
-    setTheme("light");
-
-  }
-
-});
-
-
-/* =====================================================
-   CLOSE POPUP OUTSIDE
-===================================================== */
-
-document.addEventListener(
-"click",
-function(event){
-
-  const popup=
-    document.getElementById("themePopup");
-
-  const button=
-    document.getElementById("themeFloat");
-
-  if(
-    popup.classList.contains("show") &&
-    !popup.contains(event.target) &&
-    !button.contains(event.target)
-  ){
-
-    popup.classList.remove("show");
-
-  }
-
-});
-
-
-/* =====================================================
-   CLOSE MOBILE MENU AFTER CLICK
-===================================================== */
-
-document
-.querySelectorAll(".nav-links a")
-.forEach(function(link){
-
-  link.addEventListener("click",function(){
-
-    if(window.innerWidth<=760){
-
-      document
-      .querySelector(".nav-links")
-      .style.display="none";
-
+  <!-- LOGIN SCREEN -->
+  <section id="login-screen" class="min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-md card p-6 sm:p-8">
+      <div class="text-center mb-6">
+        <div class="inline-flex rounded-full bg-blue-50 text-blue-700 px-3 py-1 text-[10px] font-extrabold tracking-widest">FXBET MOB CASH</div>
+        <div class="mx-auto mt-4 w-14 h-14 rounded-2xl bg-slate-900 text-white flex items-center justify-center text-2xl">♛</div>
+        <h1 class="text-2xl font-extrabold mt-3">Master Login</h1>
+        <p class="text-xs text-slate-500 mt-1">Authorized Master account only</p>
+      </div>
+      <form id="login-form" class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-slate-600 mb-1.5">Master Email</label>
+          <input id="email" class="field" type="email" autocomplete="username" placeholder="Enter master email" required>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-600 mb-1.5">Password</label>
+          <input id="password" class="field" type="password" autocomplete="current-password" placeholder="Enter password" required>
+        </div>
+        <div id="login-error" class="hidden rounded-xl bg-rose-50 border border-rose-200 p-3 text-xs font-bold text-rose-700"></div>
+        <button id="login-btn" class="btn w-full bg-blue-600 hover:bg-blue-700 text-white py-3" type="submit">LOGIN TO MASTER PANEL</button>
+      </form>
+      <p class="text-[11px] text-slate-400 text-center mt-5">Master access is checked using the Firestore <b>masters</b> collection.</p>
+    </div>
+  </section>
+
+  <!-- MAIN MASTER PANEL -->
+  <main id="app-screen" class="hidden min-h-screen">
+    <!-- SIDE MENU BACKDROP -->
+    <div id="side-menu-backdrop" class="hidden fixed inset-0 z-40 bg-slate-950/60 backdrop-blur-[2px] transition-opacity"></div>
+
+    <!-- SIDE MENU DRAWER -->
+    <aside id="side-menu-drawer" class="fixed top-0 left-0 z-50 h-full w-72 max-w-[82vw] bg-slate-950 text-white shadow-2xl border-r border-slate-800 flex flex-col justify-between transform -translate-x-full transition-transform duration-200 ease-out">
+      <div>
+        <div class="p-5 border-b border-slate-800/90 flex items-center justify-between gap-2">
+          <div>
+            <div class="text-[10px] tracking-[.2em] text-blue-400 font-extrabold">FXBET MOB CASH</div>
+            <h2 class="text-base font-extrabold text-white mt-0.5">MASTER MENU</h2>
+          </div>
+          <button type="button" id="close-side-menu" class="w-9 h-9 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white flex items-center justify-center text-sm font-bold">
+            ✕
+          </button>
+        </div>
+
+        <nav class="p-3.5 space-y-1.5">
+          <button type="button" class="side-nav-btn active" data-view="overview">
+            <span>Overview</span>
+            <span class="text-xs opacity-75">→</span>
+          </button>
+          <button type="button" class="side-nav-btn" data-view="agents">
+            <span>Agents & Mob Cash</span>
+            <span class="text-xs opacity-75">→</span>
+          </button>
+          <button type="button" class="side-nav-btn" data-view="transactions">
+            <span>Deposit / Withdrawal</span>
+            <span class="text-xs opacity-75">→</span>
+          </button>
+          <button type="button" class="side-nav-btn" data-view="commissions">
+            <span>Commissions & Balances</span>
+            <span class="text-xs opacity-75">→</span>
+          </button>
+          <button type="button" class="side-nav-btn" data-view="devicelocks">
+            <span>Device Locks</span>
+            <span class="text-xs opacity-75">→</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="p-3.5 border-t border-slate-800/90 space-y-2.5">
+        <button type="button" id="side-logout-btn" class="w-full flex items-center justify-between px-4 py-3 rounded-xl bg-rose-600/15 hover:bg-rose-600 text-rose-300 hover:text-white text-xs font-extrabold transition cursor-pointer">
+          <span>Logout</span>
+          <span>↗</span>
+        </button>
+        <div class="text-[10px] text-slate-500 text-center">FXBET MOB CASH • MASTER CONTROL</div>
+      </div>
+    </aside>
+
+    <!-- TOP HEADER -->
+    <header class="bg-slate-950 text-white sticky top-0 z-20 shadow-lg">
+      <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <button type="button" id="open-side-menu" title="Open Menu" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-lg font-bold shrink-0 cursor-pointer">
+            ☰
+          </button>
+          <div class="min-w-0">
+            <div class="text-[10px] tracking-[.2em] text-blue-400 font-extrabold">FXBET MOB CASH</div>
+            <h1 id="active-page-title" class="text-base sm:text-xl font-extrabold truncate">Overview</h1>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="max-w-6xl mx-auto p-4 sm:p-6 space-y-5">
+      <div id="notice" class="hidden rounded-xl p-3 text-xs font-bold"></div>
+
+      <!-- OVERVIEW VIEW -->
+      <section id="view-overview" class="space-y-5">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h2 class="text-xl font-extrabold">Dashboard Overview</h2>
+            <p class="text-xs text-slate-500 mt-1">Summary of all Agent accounts and transactions</p>
+          </div>
+          <button id="refresh-btn" class="btn bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">↻ Refresh</button>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <div class="card p-4">
+            <p class="text-xs text-slate-500 font-bold">Total / Active Agents</p>
+            <p id="stat-agents" class="text-2xl font-extrabold mt-2">—</p>
+          </div>
+          <div class="card p-4">
+            <p class="text-xs text-slate-500 font-bold">Total Agents Mob Cash</p>
+            <p id="stat-total-balance" class="text-xl font-extrabold text-blue-600 mt-2">—</p>
+          </div>
+          <div class="card p-4">
+            <p class="text-xs text-slate-500 font-bold">Deposits / Withdrawals</p>
+            <p id="stat-tx-count" class="text-2xl font-extrabold mt-2">—</p>
+          </div>
+          <div class="card p-4">
+            <p class="text-xs text-slate-500 font-bold">Total Commissions</p>
+            <p id="stat-commissions" class="text-xl font-extrabold text-emerald-600 mt-2">—</p>
+          </div>
+        </div>
+
+        <div class="card p-4 sm:p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-extrabold">Agent Balances & Commissions Quick View</h3>
+            <button class="text-xs font-extrabold text-blue-600 cursor-pointer" data-goto="agents">Manage Agents →</button>
+          </div>
+          <div id="recent-agents" class="text-sm text-slate-400">Loading…</div>
+        </div>
+      </section>
+
+      <!-- AGENTS & MOB CASH VIEW -->
+      <section id="view-agents" class="hidden space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-xl font-extrabold">Agent Management & Mob Cash Top-Up</h2>
+            <p class="text-xs text-slate-500 mt-1">Create agents, activate/deactivate accounts, permanently delete accounts, and manage Mob Cash</p>
+          </div>
+          <div class="flex gap-2">
+            <button id="open-fund" class="btn bg-emerald-600 hover:bg-emerald-700 text-white">Send Mob Cash</button>
+            <button id="open-create" class="btn bg-blue-600 hover:bg-blue-700 text-white">＋ Create Agent</button>
+          </div>
+        </div>
+
+        <!-- SEND MOB CASH PANEL -->
+        <div id="fund-panel" class="hidden card p-4 sm:p-5 border-emerald-200 bg-emerald-50/30">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-extrabold text-emerald-900">Send / Adjust Agent Mob Cash</h3>
+            <button id="close-fund" class="text-slate-400 hover:text-slate-700 text-xl font-bold">×</button>
+          </div>
+          <form id="fund-agent-form" class="grid sm:grid-cols-4 gap-3">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Select Agent</label>
+              <input type="hidden" id="fund-agent-uid" value="">
+              <button type="button" id="fund-agent-picker-btn" class="field flex items-center justify-between gap-2 text-left font-bold text-slate-800 hover:border-emerald-500 bg-white">
+                <span id="fund-agent-picker-label" class="truncate">-- Select an Agent --</span>
+                <span class="text-xs text-slate-400 shrink-0">▼</span>
+              </button>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Action Type</label>
+              <input type="hidden" id="fund-type" value="add">
+              <button type="button" id="fund-type-picker-btn" class="field flex items-center justify-between gap-2 text-left font-bold text-slate-800 hover:border-emerald-500 bg-white">
+                <span id="fund-type-picker-label" class="truncate">Add Mob Cash (+)</span>
+                <span class="text-xs text-slate-400 shrink-0">▼</span>
+              </button>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Amount (LKR)</label>
+              <input id="fund-amount" class="field" type="number" min="1" step="any" required placeholder="50000">
+            </div>
+            <div class="sm:col-span-4 flex justify-end">
+              <button id="fund-agent-btn" type="submit" class="btn bg-emerald-600 hover:bg-emerald-700 text-white px-6">
+                Confirm & Update Mob Cash
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- CREATE AGENT PANEL -->
+        <div id="create-panel" class="hidden card p-4 sm:p-5">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-extrabold">Create New Agent Account</h3>
+            <button id="close-create" class="text-slate-400 hover:text-slate-700 text-xl font-bold">×</button>
+          </div>
+          <form id="create-agent-form" class="grid sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Agent Email</label>
+              <input id="agent-email" class="field" type="email" required placeholder="agent@example.com">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Temporary Password</label>
+              <input id="agent-password" class="field" type="password" minlength="6" required placeholder="At least 6 characters">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Agent EPOS / Code</label>
+              <input id="agent-epos" class="field" type="text" required placeholder="Example: FX-1185659">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Initial Mob Cash Balance (LKR)</label>
+              <input id="agent-initial-balance" class="field" type="number" min="0" value="0" required placeholder="0">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Mob Cash Limit (LKR)</label>
+              <input id="agent-limit" class="field" type="number" min="1000" value="100000" required placeholder="100000">
+            </div>
+            <div class="flex items-end">
+              <button id="create-agent-btn" type="submit" class="btn w-full bg-slate-900 hover:bg-slate-800 text-white py-3">
+                Create Agent Account
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- ALL AGENTS TABLE -->
+        <div class="card overflow-hidden">
+          <div class="p-4 border-b border-slate-100 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <h3 class="font-extrabold">All Agents</h3>
+              <span id="agent-count" class="text-xs font-bold text-slate-500">0 agents</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button type="button" class="btn bg-slate-900 text-white py-1.5 px-3 text-[11px]" data-agent-filter="ALL">All</button>
+              <button type="button" class="btn bg-slate-100 text-slate-700 py-1.5 px-3 text-[11px]" data-agent-filter="ACTIVE">Active</button>
+              <button type="button" class="btn bg-slate-100 text-slate-700 py-1.5 px-3 text-[11px]" data-agent-filter="INACTIVE">Deactivated</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Agent Email</th>
+                  <th>EPOS / Code</th>
+                  <th>Mob Cash Balance</th>
+                  <th>Limit</th>
+                  <th>Total Commission</th>
+                  <th>Status</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="agents-table">
+                <tr><td colspan="7" class="text-center text-slate-400">Loading…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRANSACTIONS VIEW (DEPOSIT & WITHDRAWAL) -->
+      <section id="view-transactions" class="hidden space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-xl font-extrabold">All Deposit & Withdrawal Transactions</h2>
+            <p class="text-xs text-slate-500 mt-1">All deposit and withdrawal records across all agents</p>
+          </div>
+          <div class="flex gap-2">
+            <input type="hidden" id="tx-filter" value="ALL">
+            <button type="button" id="tx-filter-picker-btn" class="field py-2.5 text-xs font-bold w-52 flex items-center justify-between gap-2 bg-white hover:border-blue-500">
+              <span id="tx-filter-picker-label" class="truncate">All Transactions</span>
+              <span class="text-slate-400 shrink-0">▼</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <div class="card p-4">
+            <p class="text-xs text-slate-500 font-bold">Total Deposits Volume</p>
+            <p id="tx-total-dep" class="text-lg font-extrabold text-emerald-700 mt-1">LKR 0.00</p>
+          </div>
+          <div class="card p-4">
+            <p class="text-xs text-slate-500 font-bold">Total Withdrawals Volume</p>
+            <p id="tx-total-wd" class="text-lg font-extrabold text-blue-700 mt-1">LKR 0.00</p>
+          </div>
+          <div class="card p-4 col-span-2 sm:col-span-1">
+            <p class="text-xs text-slate-500 font-bold">Total Transactions Count</p>
+            <p id="tx-total-cnt" class="text-lg font-extrabold mt-1">0</p>
+          </div>
+        </div>
+
+        <div class="card overflow-hidden">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Type</th>
+                  <th>Transaction ID</th>
+                  <th>Player ID</th>
+                  <th>Withdrawal Code</th>
+                  <th>Amount (LKR)</th>
+                  <th>Agent (Email / EPOS)</th>
+                  <th>Date & Time</th>
+                </tr>
+              </thead>
+              <tbody id="transactions-table">
+                <tr><td colspan="7" class="text-center text-slate-400">Loading…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMMISSIONS & BALANCES VIEW -->
+      <section id="view-commissions" class="hidden space-y-5">
+        <div>
+          <h2 class="text-xl font-extrabold">Agent Commissions & Balances Summary</h2>
+          <p class="text-xs text-slate-500 mt-1">Commission and Mob Cash balance breakdown by agent</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+          <div class="card p-4">
+            <p class="text-xs text-slate-500 font-bold">Total Combined Commission</p>
+            <p id="total-commission" class="text-xl font-extrabold text-emerald-700 mt-2">LKR 0.00</p>
+          </div>
+          <div class="card p-4">
+            <p class="text-xs text-slate-500 font-bold">Deposit Commission (5%)</p>
+            <p id="total-dep-commission" class="text-xl font-extrabold mt-2">LKR 0.00</p>
+          </div>
+          <div class="card p-4 col-span-2 sm:col-span-1">
+            <p class="text-xs text-slate-500 font-bold">Withdrawal Commission (2%)</p>
+            <p id="total-wd-commission" class="text-xl font-extrabold mt-2">LKR 0.00</p>
+          </div>
+        </div>
+
+        <!-- AGENT-WISE SUMMARY TABLE -->
+        <div class="card overflow-hidden">
+          <div class="p-4 border-b border-slate-100">
+            <h3 class="font-extrabold">Agent-wise Balance & Commission Breakdown</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Agent Email</th>
+                  <th>EPOS</th>
+                  <th>Current Mob Cash Balance</th>
+                  <th>Deposit Com (5%)</th>
+                  <th>Withdrawal Com (2%)</th>
+                  <th>Total Commission</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="agent-summary-table">
+                <tr><td colspan="7" class="text-center text-slate-400">Loading…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- DETAILED COMMISSION LOGS -->
+        <div class="card overflow-hidden">
+          <div class="p-4 border-b border-slate-100">
+            <h3 class="font-extrabold">All Commission Records</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Type</th>
+                  <th>Transaction ID</th>
+                  <th>Player ID</th>
+                  <th>Amount</th>
+                  <th>Rate</th>
+                  <th>Commission</th>
+                  <th>Agent</th>
+                  <th>Date</th>
+                </tr>
+              </thead>
+              <tbody id="commissions-table">
+                <tr><td colspan="8" class="text-center text-slate-400">Loading…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEVICE LOCKS VIEW -->
+      <section id="view-devicelocks" class="hidden space-y-5">
+        <div>
+          <h2 class="text-xl font-extrabold">Device Lock / Unlock Control</h2>
+          <p class="text-xs text-slate-500 mt-1">Lock or unlock app access by Device ID</p>
+        </div>
+
+        <div class="card p-4 sm:p-5">
+          <h3 class="font-extrabold mb-3">Add / Lock Device</h3>
+          <form id="device-lock-form" class="grid sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Device ID</label>
+              <input id="lock-device-id" class="field font-mono" type="text" required placeholder="e.g. 9f8a7b6c5d4e3f2a">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-600 mb-1.5">Friend / User Note</label>
+              <input id="lock-device-note" class="field" type="text" placeholder="e.g. Kasun Phone">
+            </div>
+            <div class="flex items-end">
+              <button id="add-lock-btn" type="submit" class="btn w-full bg-rose-600 hover:bg-rose-700 text-white py-3">
+                Lock Device
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card overflow-hidden">
+          <div class="p-4 border-b border-slate-100 flex items-center justify-between">
+            <h3 class="font-extrabold">Managed Devices</h3>
+            <span id="device-lock-count" class="text-xs font-bold text-slate-500">0 devices</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Device ID</th>
+                  <th>Note</th>
+                  <th>Status</th>
+                  <th>Updated</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="device-locks-table">
+                <tr><td colspan="5" class="text-center text-slate-400">Loading…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <footer class="text-center text-[10px] text-slate-400 py-3">FXBET MOB CASH • MASTER PANEL</footer>
+    </div>
+  </main>
+
+  <!-- CUSTOM OPTION PICKER POPUP (ACTION TYPE / TX FILTER) -->
+  <div id="option-picker-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-[2px] p-4">
+    <div id="option-picker-card" class="w-full max-w-sm rounded-3xl bg-white p-5 shadow-2xl border border-slate-200 space-y-3.5 transform transition-all duration-150 scale-95 opacity-0">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <div class="text-[10px] font-extrabold uppercase tracking-widest text-blue-600">FXBET MOB CASH</div>
+          <h3 id="option-picker-title" class="text-base font-extrabold text-slate-900">Select Option</h3>
+        </div>
+        <button type="button" id="close-option-picker" class="text-slate-400 hover:text-slate-700 text-sm font-bold px-2 py-1 rounded-lg">✕</button>
+      </div>
+      <div id="option-picker-list" class="space-y-2"></div>
+    </div>
+  </div>
+
+  <!-- CUSTOM AGENT PICKER POPUP -->
+  <div id="agent-picker-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-[2px] p-4">
+    <div id="agent-picker-card" class="w-full max-w-md rounded-3xl bg-white p-5 shadow-2xl border border-slate-200 space-y-3.5 transform transition-all duration-150 scale-95 opacity-0">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <div class="text-[10px] font-extrabold uppercase tracking-widest text-emerald-600">FXBET MOB CASH</div>
+          <h3 class="text-base font-extrabold text-slate-900">Select an Agent</h3>
+        </div>
+        <button type="button" id="close-agent-picker" class="text-slate-400 hover:text-slate-700 text-sm font-bold px-2 py-1 rounded-lg">✕</button>
+      </div>
+
+      <input type="text" id="agent-picker-search" class="field bg-slate-50" placeholder="Search by email or EPOS...">
+
+      <div id="agent-picker-list" class="max-h-64 overflow-y-auto space-y-2 pr-1"></div>
+    </div>
+  </div>
+
+  <!-- CUSTOM POPUP / CONFIRM MODAL -->
+  <div id="master-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-[2px] p-4">
+    <div id="master-modal-card" class="w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl border border-slate-200 space-y-4 transform transition-all duration-150 scale-95 opacity-0">
+      <div class="flex items-start justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div id="master-modal-icon" class="w-11 h-11 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center font-extrabold text-lg shrink-0">
+            !
+          </div>
+          <div>
+            <div class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">FXBET MOB CASH • MASTER</div>
+            <h3 id="master-modal-title" class="text-base font-extrabold text-slate-900">Confirm Action</h3>
+          </div>
+        </div>
+        <button type="button" id="master-modal-x" class="text-slate-400 hover:text-slate-700 text-sm font-bold px-2 py-1 rounded-lg">✕</button>
+      </div>
+
+      <div id="master-modal-message" class="text-xs sm:text-sm text-slate-600 leading-relaxed whitespace-pre-line bg-slate-50 border border-slate-200/80 rounded-2xl p-4"></div>
+
+      <div id="master-modal-actions" class="flex items-center justify-end gap-2.5 pt-1">
+        <button type="button" id="master-modal-cancel" class="btn bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2.5">
+          Cancel
+        </button>
+        <button type="button" id="master-modal-ok" class="btn bg-rose-600 hover:bg-rose-700 text-white px-5 py-2.5">
+          Delete Permanently
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js';
+    import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut, createUserWithEmailAndPassword } from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js';
+    import { getFirestore, doc, getDoc, getDocs, collection, setDoc, updateDoc, deleteDoc, addDoc, increment, serverTimestamp } from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js';
+
+    const firebaseConfig = {
+      apiKey: 'AIzaSyCBRgFWPwZuxR4IT1rWciEyz4aZ-8CeE6E',
+      authDomain: 'luckybet-ce14b.firebaseapp.com',
+      projectId: 'luckybet-ce14b',
+      storageBucket: 'luckybet-ce14b.firebasestorage.app',
+      messagingSenderId: '196934113642',
+      appId: '1:196934113642:web:0013306a4a6e3a0e622d13',
+      measurementId: 'G-9F4ETC064M'
+    };
+
+    const app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+    const secondaryApp = initializeApp(firebaseConfig, 'AgentAccountCreator');
+    const secondaryAuth = getAuth(secondaryApp);
+
+    const $ = id => document.getElementById(id);
+    let currentMasterUid = null;
+    let cachedAgents = [];
+    let cachedDeposits = [];
+    let cachedWithdrawals = [];
+    let cachedCommissions = [];
+    let cachedDeviceLocks = [];
+    let agentStatusFilter = 'ALL';
+
+    const VIEW_TITLES = {
+      overview: 'Overview',
+      agents: 'Agents & Mob Cash',
+      transactions: 'Deposit / Withdrawal',
+      commissions: 'Commissions & Balances',
+      devicelocks: 'Device Locks'
+    };
+
+    function openSideMenu() {
+      $('side-menu-backdrop').classList.remove('hidden');
+      requestAnimationFrame(() => {
+        $('side-menu-drawer').classList.remove('-translate-x-full');
+      });
     }
 
-  });
+    function closeSideMenu() {
+      $('side-menu-drawer').classList.add('-translate-x-full');
+      setTimeout(() => {
+        $('side-menu-backdrop').classList.add('hidden');
+      }, 200);
+    }
 
-});
+    $('open-side-menu').addEventListener('click', openSideMenu);
+    $('close-side-menu').addEventListener('click', closeSideMenu);
+    $('side-menu-backdrop').addEventListener('click', closeSideMenu);
 
-</script>
+    const FUND_TYPE_OPTIONS = [
+      { value: 'add', label: 'Add Mob Cash (+)', desc: 'Increase agent Mob Cash balance' },
+      { value: 'deduct', label: 'Deduct Mob Cash (-)', desc: 'Reduce agent Mob Cash balance' },
+      { value: 'limit', label: 'Update Limit', desc: 'Set new Mob Cash limit' }
+    ];
 
+    const TX_FILTER_OPTIONS = [
+      { value: 'ALL', label: 'All Transactions', desc: 'Show deposits and withdrawals' },
+      { value: 'Deposit', label: 'Deposits Only', desc: 'Show deposit records only' },
+      { value: 'Withdrawal', label: 'Withdrawals Only', desc: 'Show withdrawal records only' }
+    ];
+
+    function setFundType(val) {
+      const found = FUND_TYPE_OPTIONS.find(o => o.value === val) || FUND_TYPE_OPTIONS[0];
+      $('fund-type').value = found.value;
+      $('fund-type-picker-label').textContent = found.label;
+    }
+
+    function setTxFilter(val) {
+      const found = TX_FILTER_OPTIONS.find(o => o.value === val) || TX_FILTER_OPTIONS[0];
+      $('tx-filter').value = found.value;
+      $('tx-filter-picker-label').textContent = found.label;
+      renderTransactions();
+    }
+
+    function openOptionPicker(title, options, currentValue, onSelect) {
+      const modal = $('option-picker-modal');
+      const card = $('option-picker-card');
+      const list = $('option-picker-list');
+      $('option-picker-title').textContent = title;
+
+      const closePicker = () => {
+        card.classList.remove('scale-100', 'opacity-100');
+        card.classList.add('scale-95', 'opacity-0');
+        setTimeout(() => modal.classList.add('hidden'), 140);
+      };
+
+      $('close-option-picker').onclick = closePicker;
+
+      list.innerHTML = options.map(opt => {
+        const active = opt.value === currentValue;
+        return `
+          <button type="button" data-opt-val="${safe(opt.value)}"
+            class="w-full text-left p-3 rounded-2xl border transition flex items-center justify-between gap-3 ${active ? 'bg-blue-50 border-blue-400' : 'bg-slate-50/70 hover:bg-slate-100 border-slate-200/80'}">
+            <div>
+              <div class="text-xs font-extrabold text-slate-900">${safe(opt.label)}</div>
+              ${opt.desc ? `<div class="text-[11px] text-slate-500 mt-0.5">${safe(opt.desc)}</div>` : ''}
+            </div>
+            <span class="w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 ${active ? 'border-blue-600' : 'border-slate-300'}">
+              ${active ? '<span class="w-2.5 h-2.5 rounded-full bg-blue-600"></span>' : ''}
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      list.querySelectorAll('[data-opt-val]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          onSelect(btn.dataset.optVal);
+          closePicker();
+        });
+      });
+
+      modal.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        card.classList.remove('scale-95', 'opacity-0');
+        card.classList.add('scale-100', 'opacity-100');
+      });
+    }
+
+    $('fund-type-picker-btn').addEventListener('click', () => {
+      openOptionPicker('Action Type', FUND_TYPE_OPTIONS, $('fund-type').value, setFundType);
+    });
+
+    $('tx-filter-picker-btn').addEventListener('click', () => {
+      openOptionPicker('Filter Transactions', TX_FILTER_OPTIONS, $('tx-filter').value, setTxFilter);
+    });
+
+    function formatAgentOptionText(a) {
+      return `${a.email || 'Agent'} (${a.epos || a.agentEpos || 'No EPOS'}) — Bal: ${money(a.balance || 0)}`;
+    }
+
+    function setSelectedFundAgent(uid) {
+      $('fund-agent-uid').value = uid || '';
+      const found = cachedAgents.find(a => a.uid === uid);
+      $('fund-agent-picker-label').textContent = found ? formatAgentOptionText(found) : '-- Select an Agent --';
+    }
+
+    function renderAgentPickerList(filterText = '') {
+      const q = String(filterText || '').trim().toLowerCase();
+      const selectedUid = $('fund-agent-uid').value;
+      const list = cachedAgents.filter(a => {
+        if (!q) return true;
+        return String(a.email || '').toLowerCase().includes(q) || String(a.epos || a.agentEpos || '').toLowerCase().includes(q);
+      });
+
+      if (!list.length) {
+        $('agent-picker-list').innerHTML = '<div class="text-center py-6 text-xs text-slate-400">No matching agents found.</div>';
+        return;
+      }
+
+      $('agent-picker-list').innerHTML = list.map(a => {
+        const isSelected = a.uid === selectedUid;
+        return `
+          <button type="button" data-pick-agent="${safe(a.uid)}"
+            class="w-full text-left p-3 rounded-2xl border transition flex items-center justify-between gap-3 ${isSelected ? 'bg-emerald-50 border-emerald-400' : 'bg-slate-50/70 hover:bg-slate-100 border-slate-200/80'}">
+            <div class="min-w-0">
+              <div class="text-xs font-extrabold text-slate-900 truncate">${safe(a.email || 'No email')}</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">EPOS: <b>${safe(a.epos || a.agentEpos || '—')}</b> • Bal: <b class="text-blue-700">${money(a.balance || 0)}</b></div>
+            </div>
+            <span class="w-5 h-5 rounded-full border-2 flex items-center justify-center shrink-0 ${isSelected ? 'border-emerald-600' : 'border-slate-300'}">
+              ${isSelected ? '<span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>' : ''}
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      document.querySelectorAll('[data-pick-agent]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          setSelectedFundAgent(btn.dataset.pickAgent);
+          closeAgentPicker();
+        });
+      });
+    }
+
+    function openAgentPicker() {
+      const modal = $('agent-picker-modal');
+      const card = $('agent-picker-card');
+      $('agent-picker-search').value = '';
+      renderAgentPickerList('');
+      modal.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        card.classList.remove('scale-95', 'opacity-0');
+        card.classList.add('scale-100', 'opacity-100');
+      });
+    }
+
+    function closeAgentPicker() {
+      const modal = $('agent-picker-modal');
+      const card = $('agent-picker-card');
+      card.classList.remove('scale-100', 'opacity-100');
+      card.classList.add('scale-95', 'opacity-0');
+      setTimeout(() => modal.classList.add('hidden'), 140);
+    }
+
+    $('fund-agent-picker-btn').addEventListener('click', openAgentPicker);
+    $('close-agent-picker').addEventListener('click', closeAgentPicker);
+    $('agent-picker-search').addEventListener('input', e => renderAgentPickerList(e.target.value));
+
+    function closeMasterModal() {
+      const modal = $('master-modal');
+      const card = $('master-modal-card');
+      card.classList.remove('scale-100', 'opacity-100');
+      card.classList.add('scale-95', 'opacity-0');
+      setTimeout(() => modal.classList.add('hidden'), 140);
+    }
+
+    function openMasterModal({ title, message, type = 'danger', okText = 'OK', cancelText = 'Cancel', showCancel = false }) {
+      return new Promise(resolve => {
+        const modal = $('master-modal');
+        const card = $('master-modal-card');
+        const icon = $('master-modal-icon');
+        const okBtn = $('master-modal-ok');
+        const cancelBtn = $('master-modal-cancel');
+        const xBtn = $('master-modal-x');
+
+        $('master-modal-title').textContent = title || 'Notice';
+        $('master-modal-message').textContent = String(message || '');
+        okBtn.textContent = okText;
+        cancelBtn.textContent = cancelText;
+        cancelBtn.classList.toggle('hidden', !showCancel);
+
+        if (type === 'danger') {
+          icon.className = 'w-11 h-11 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center font-extrabold text-lg shrink-0';
+          icon.textContent = '!';
+          okBtn.className = 'btn bg-rose-600 hover:bg-rose-700 text-white px-5 py-2.5';
+        } else if (type === 'success') {
+          icon.className = 'w-11 h-11 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-extrabold text-lg shrink-0';
+          icon.textContent = '✓';
+          okBtn.className = 'btn bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2.5';
+        } else {
+          icon.className = 'w-11 h-11 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center font-extrabold text-lg shrink-0';
+          icon.textContent = 'i';
+          okBtn.className = 'btn bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5';
+        }
+
+        const cleanup = result => {
+          okBtn.onclick = null;
+          cancelBtn.onclick = null;
+          xBtn.onclick = null;
+          closeMasterModal();
+          resolve(result);
+        };
+
+        okBtn.onclick = () => cleanup(true);
+        cancelBtn.onclick = () => cleanup(false);
+        xBtn.onclick = () => cleanup(false);
+
+        modal.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          card.classList.remove('scale-95', 'opacity-0');
+          card.classList.add('scale-100', 'opacity-100');
+        });
+      });
+    }
+
+    function showMasterPopup(message, title = 'Notice', type = 'info') {
+      return openMasterModal({ title, message, type, okText: 'OK', showCancel: false });
+    }
+
+    function showMasterConfirm(message, title = 'Confirm Action', okText = 'Confirm', type = 'danger') {
+      return openMasterModal({ title, message, type, okText, cancelText: 'Cancel', showCancel: true });
+    }
+
+    function showNotice(message, good = false) {
+      const el = $('notice');
+      el.textContent = message;
+      el.className = `rounded-xl p-3 text-xs font-bold ${good ? 'bg-emerald-50 border border-emerald-200 text-emerald-700' : 'bg-rose-50 border border-rose-200 text-rose-700'}`;
+      el.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function money(value) {
+      return 'LKR ' + Number(value || 0).toLocaleString('en-LK', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function safe(value) {
+      return String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function dateText(value) {
+      try { return value?.toDate ? value.toDate().toLocaleString() : '—'; } catch { return '—'; }
+    }
+
+    function setLoggedIn(yes) {
+      $('login-screen').classList.toggle('hidden', yes);
+      $('app-screen').classList.toggle('hidden', !yes);
+      if (!yes) closeSideMenu();
+    }
+
+    function getAgentLabel(uid) {
+      const agent = cachedAgents.find(a => a.uid === uid);
+      if (!agent) return uid ? `Deleted Agent (${uid.slice(0, 8)}…)` : '—';
+      return `${agent.email || 'Agent'} (${agent.epos || agent.agentEpos || 'No EPOS'})`;
+    }
+
+    async function verifyMaster(user) {
+      const snap = await getDoc(doc(db, 'masters', user.uid));
+      return snap.exists() && snap.data()?.active === true && snap.data()?.role === 'master';
+    }
+
+    $('login-form').addEventListener('submit', async e => {
+      e.preventDefault();
+      $('login-error').classList.add('hidden');
+      $('login-btn').disabled = true;
+      $('login-btn').textContent = 'Checking…';
+      try {
+        const cred = await signInWithEmailAndPassword(auth, $('email').value.trim(), $('password').value);
+        if (!(await verifyMaster(cred.user))) {
+          await signOut(auth);
+          throw new Error('This account does not have Master permissions. Check the masters collection.');
+        }
+        currentMasterUid = cred.user.uid;
+        $('login-form').reset();
+        setLoggedIn(true);
+        await loadAll();
+      } catch (err) {
+        $('login-error').textContent = err.message || 'Login failed.';
+        $('login-error').classList.remove('hidden');
+      } finally {
+        $('login-btn').disabled = false;
+        $('login-btn').textContent = 'LOGIN TO MASTER PANEL';
+      }
+    });
+
+    onAuthStateChanged(auth, async user => {
+      if (!user) { currentMasterUid = null; setLoggedIn(false); return; }
+      try {
+        if (await verifyMaster(user)) {
+          currentMasterUid = user.uid;
+          setLoggedIn(true);
+          await loadAll();
+        } else {
+          await signOut(auth);
+          setLoggedIn(false);
+        }
+      } catch (err) {
+        console.error(err);
+        setLoggedIn(false);
+        $('login-error').textContent = 'Master access check failed. Check Firestore Security Rules.';
+        $('login-error').classList.remove('hidden');
+      }
+    });
+
+    async function performLogout() {
+      closeSideMenu();
+      await signOut(auth);
+      setLoggedIn(false);
+    }
+
+    $('side-logout-btn').addEventListener('click', performLogout);
+    $('refresh-btn').addEventListener('click', loadAll);
+    document.querySelectorAll('[data-view]').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view, true)));
+    document.querySelectorAll('[data-goto]').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.goto, false)));
+
+    document.querySelectorAll('[data-agent-filter]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        agentStatusFilter = btn.dataset.agentFilter;
+        document.querySelectorAll('[data-agent-filter]').forEach(b => {
+          b.classList.remove('bg-slate-900', 'text-white');
+          b.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        btn.classList.remove('bg-slate-100', 'text-slate-700');
+        btn.classList.add('bg-slate-900', 'text-white');
+        renderAgentsTable();
+      });
+    });
+
+    function switchView(name, fromSideMenu = false) {
+      ['overview', 'agents', 'transactions', 'commissions', 'devicelocks'].forEach(v => $('view-' + v).classList.toggle('hidden', v !== name));
+      document.querySelectorAll('.side-nav-btn').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+      if ($('active-page-title')) $('active-page-title').textContent = VIEW_TITLES[name] || 'Master Panel';
+      $('notice').classList.add('hidden');
+      if (fromSideMenu) closeSideMenu();
+    }
+
+    $('open-create').addEventListener('click', () => {
+      $('fund-panel').classList.add('hidden');
+      $('create-panel').classList.remove('hidden');
+    });
+    $('close-create').addEventListener('click', () => $('create-panel').classList.add('hidden'));
+
+    $('open-fund').addEventListener('click', () => {
+      $('create-panel').classList.add('hidden');
+      $('fund-panel').classList.remove('hidden');
+    });
+    $('close-fund').addEventListener('click', () => $('fund-panel').classList.add('hidden'));
+
+    async function loadAll() {
+      if (!currentMasterUid) return;
+      $('refresh-btn').disabled = true;
+      $('refresh-btn').textContent = 'Loading…';
+      try {
+        const [agentSnap, depositSnap, withdrawalSnap, commissionSnap, lockSnap] = await Promise.all([
+          getDocs(collection(db, 'agents')),
+          getDocs(collection(db, 'deposits')),
+          getDocs(collection(db, 'withdrawals')),
+          getDocs(collection(db, 'commissions')),
+          getDocs(collection(db, 'device_locks'))
+        ]);
+        cachedAgents = agentSnap.docs.map(d => ({ uid: d.id, ...d.data() }));
+        cachedDeposits = depositSnap.docs.map(d => ({ id: d.id, txType: 'Deposit', ...d.data() }));
+        cachedWithdrawals = withdrawalSnap.docs.map(d => ({ id: d.id, txType: 'Withdrawal', ...d.data() }));
+        cachedCommissions = commissionSnap.docs.map(d => ({ id: d.id, ...d.data() }));
+        cachedDeviceLocks = lockSnap.docs.map(d => ({ id: d.id, ...d.data() }));
+        renderAll();
+      } catch (err) {
+        console.error(err);
+        showNotice('Failed to load data. Check and publish Firestore Security Rules. ' + (err.code || err.message));
+      } finally {
+        $('refresh-btn').disabled = false;
+        $('refresh-btn').textContent = '↻ Refresh';
+      }
+    }
+
+    function getAgentCommissions(uid) {
+      const list = cachedCommissions.filter(c => c.agentUid === uid);
+      const dep = list.filter(c => c.type === 'Deposit').reduce((s, c) => s + Number(c.commissionAmount || 0), 0);
+      const wd = list.filter(c => c.type === 'Withdrawal').reduce((s, c) => s + Number(c.commissionAmount || 0), 0);
+      return { dep, wd, total: dep + wd };
+    }
+
+    function renderAll() {
+      const activeCount = cachedAgents.filter(a => a.active === true).length;
+      const totalAgentBalance = cachedAgents.reduce((s, a) => s + Number(a.balance || 0), 0);
+      const totalCommission = cachedCommissions.reduce((s, c) => s + Number(c.commissionAmount || 0), 0);
+
+      $('stat-agents').textContent = `${cachedAgents.length} / ${activeCount} Active`;
+      $('stat-total-balance').textContent = money(totalAgentBalance);
+      $('stat-tx-count').textContent = `${cachedDeposits.length} Dep / ${cachedWithdrawals.length} Wd`;
+      $('stat-commissions').textContent = money(totalCommission);
+      $('agent-count').textContent = `${cachedAgents.length} agents`;
+
+      setSelectedFundAgent($('fund-agent-uid').value);
+
+      $('recent-agents').innerHTML = cachedAgents.map(a => {
+        const com = getAgentCommissions(a.uid);
+        return `
+          <div class="flex flex-wrap items-center justify-between gap-3 py-2.5 border-b border-slate-100 last:border-0">
+            <div class="min-w-0">
+              <div class="font-bold text-slate-800 text-xs">${safe(a.email || 'No email')} <span class="text-slate-400 font-normal">(${safe(a.epos || '—')})</span></div>
+              <div class="text-[11px] text-slate-500 mt-0.5">Balance: <b class="text-blue-700">${money(a.balance || 0)}</b> • Commission: <b class="text-emerald-700">${money(com.total)}</b></div>
+            </div>
+            <span class="pill ${a.active === true ? 'bg-emerald-100 text-emerald-700' : 'bg-rose-100 text-rose-700'}">${a.active === true ? 'ACTIVE' : 'DEACTIVATED'}</span>
+          </div>
+        `;
+      }).join('') || '<p class="text-sm text-slate-400">No Agent accounts found.</p>';
+
+      renderAgentsTable();
+      renderTransactions();
+      renderCommissions();
+      renderDeviceLocks();
+    }
+
+    function renderAgentsTable() {
+      const filteredAgents = cachedAgents.filter(a => {
+        if (agentStatusFilter === 'ACTIVE') return a.active === true;
+        if (agentStatusFilter === 'INACTIVE') return a.active !== true;
+        return true;
+      });
+
+      $('agents-table').innerHTML = filteredAgents.map(a => {
+        const com = getAgentCommissions(a.uid);
+        const isActive = a.active === true;
+        return `
+          <tr>
+            <td class="font-bold text-slate-900">${safe(a.email || '—')}</td>
+            <td>${safe(a.epos || a.agentEpos || '—')}</td>
+            <td class="font-extrabold text-blue-700">${money(a.balance || 0)}</td>
+            <td>${money(a.limit || 100000)}</td>
+            <td class="font-bold text-emerald-700">${money(com.total)}</td>
+            <td><span class="pill ${isActive ? 'bg-emerald-100 text-emerald-700' : 'bg-rose-100 text-rose-700'}">${isActive ? 'ACTIVE' : 'DEACTIVATED'}</span></td>
+            <td>
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button class="btn bg-blue-50 hover:bg-blue-100 text-blue-700" data-quick-fund="${safe(a.uid)}">+ Mob Cash</button>
+                <button class="btn ${isActive ? 'bg-amber-100 hover:bg-amber-200 text-amber-900' : 'bg-emerald-600 hover:bg-emerald-700 text-white'}" data-toggle-agent="${safe(a.uid)}" data-active="${isActive}">
+                  ${isActive ? 'Deactivate' : 'Activate'}
+                </button>
+                <button class="btn bg-rose-600 hover:bg-rose-700 text-white" data-delete-agent="${safe(a.uid)}" data-email="${safe(a.email || a.uid)}">
+                  Delete
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('') || '<tr><td colspan="7" class="text-center text-slate-400">No matching Agent accounts found.</td></tr>';
+
+      document.querySelectorAll('[data-toggle-agent]').forEach(btn =>
+        btn.addEventListener('click', () => toggleAgent(btn.dataset.toggleAgent, btn.dataset.active === 'true'))
+      );
+      document.querySelectorAll('[data-delete-agent]').forEach(btn =>
+        btn.addEventListener('click', () => deleteAgentPermanently(btn.dataset.deleteAgent, btn.dataset.email))
+      );
+      document.querySelectorAll('[data-quick-fund]').forEach(btn =>
+        btn.addEventListener('click', () => {
+          $('create-panel').classList.add('hidden');
+          $('fund-panel').classList.remove('hidden');
+          setSelectedFundAgent(btn.dataset.quickFund);
+          setFundType('add');
+          $('fund-amount').focus();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        })
+      );
+    }
+
+    function renderTransactions() {
+      const filter = $('tx-filter').value;
+      const allTx = [...cachedDeposits, ...cachedWithdrawals].sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));
+      const filtered = filter === 'ALL' ? allTx : allTx.filter(t => t.txType === filter);
+
+      const depVol = cachedDeposits.reduce((s, d) => s + Number(d.amount || 0), 0);
+      const wdVol = cachedWithdrawals.reduce((s, w) => s + Number(w.amount || 0), 0);
+      $('tx-total-dep').textContent = money(depVol);
+      $('tx-total-wd').textContent = money(wdVol);
+      $('tx-total-cnt').textContent = allTx.length;
+
+      $('transactions-table').innerHTML = filtered.map(t => {
+        const isDep = t.txType === 'Deposit';
+        return `
+          <tr>
+            <td><span class="pill ${isDep ? 'bg-emerald-100 text-emerald-700' : 'bg-blue-100 text-blue-700'}">${safe(t.txType)}</span></td>
+            <td class="font-mono text-[11px] font-bold">${safe(t.transactionId || t.id)}</td>
+            <td class="font-bold">${safe(t.profileId || t.playerId || '—')}</td>
+            <td class="font-mono text-[11px]">${safe(t.withdrawalCode || '—')}</td>
+            <td class="font-extrabold ${isDep ? 'text-emerald-700' : 'text-blue-700'}">${money(t.amount)}</td>
+            <td class="text-xs">${safe(getAgentLabel(t.agentUid))}</td>
+            <td>${safe(dateText(t.createdAt))}</td>
+          </tr>
+        `;
+      }).join('') || '<tr><td colspan="7" class="text-center text-slate-400">No transactions found.</td></tr>';
+    }
+
+    function renderCommissions() {
+      const depComTotal = cachedCommissions.filter(c => c.type === 'Deposit').reduce((s, c) => s + Number(c.commissionAmount || 0), 0);
+      const wdComTotal = cachedCommissions.filter(c => c.type === 'Withdrawal').reduce((s, c) => s + Number(c.commissionAmount || 0), 0);
+      $('total-commission').textContent = money(depComTotal + wdComTotal);
+      $('total-dep-commission').textContent = money(depComTotal);
+      $('total-wd-commission').textContent = money(wdComTotal);
+
+      $('agent-summary-table').innerHTML = cachedAgents.map(a => {
+        const com = getAgentCommissions(a.uid);
+        return `
+          <tr>
+            <td class="font-bold">${safe(a.email || '—')}</td>
+            <td>${safe(a.epos || '—')}</td>
+            <td class="font-extrabold text-blue-700">${money(a.balance || 0)}</td>
+            <td class="text-emerald-700 font-semibold">${money(com.dep)}</td>
+            <td class="text-blue-700 font-semibold">${money(com.wd)}</td>
+            <td class="font-extrabold text-slate-900">${money(com.total)}</td>
+            <td><span class="pill ${a.active === true ? 'bg-emerald-100 text-emerald-700' : 'bg-rose-100 text-rose-700'}">${a.active === true ? 'ACTIVE' : 'DEACTIVATED'}</span></td>
+          </tr>
+        `;
+      }).join('') || '<tr><td colspan="7" class="text-center text-slate-400">No agents found.</td></tr>';
+
+      $('commissions-table').innerHTML = cachedCommissions
+        .slice()
+        .sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0))
+        .map(c => `
+          <tr>
+            <td><span class="pill ${c.type === 'Deposit' ? 'bg-emerald-100 text-emerald-700' : 'bg-blue-100 text-blue-700'}">${safe(c.type || '—')}</span></td>
+            <td class="font-mono text-[11px]">${safe(c.transactionId || c.id)}</td>
+            <td class="font-bold">${safe(c.playerId || '—')}</td>
+            <td>${money(c.amount)}</td>
+            <td>${(Number(c.rate || 0) * 100).toFixed(0)}%</td>
+            <td class="font-bold text-emerald-700">${money(c.commissionAmount)}</td>
+            <td class="text-xs">${safe(getAgentLabel(c.agentUid))}</td>
+            <td>${safe(dateText(c.createdAt))}</td>
+          </tr>
+        `).join('') || '<tr><td colspan="8" class="text-center text-slate-400">No commission records.</td></tr>';
+    }
+
+    function renderDeviceLocks() {
+      $('device-lock-count').textContent = `${cachedDeviceLocks.length} devices`;
+      $('device-locks-table').innerHTML = cachedDeviceLocks.map(item => {
+        const isLocked = item.locked === true;
+        return `
+          <tr>
+            <td class="font-mono text-xs font-bold text-slate-900">${safe(item.deviceId || item.id)}</td>
+            <td>${safe(item.note || '—')}</td>
+            <td><span class="pill ${isLocked ? 'bg-rose-100 text-rose-700' : 'bg-emerald-100 text-emerald-700'}">${isLocked ? 'LOCKED' : 'UNLOCKED'}</span></td>
+            <td>${safe(dateText(item.updatedAt))}</td>
+            <td>
+              <div class="flex items-center gap-1.5">
+                <button class="btn ${isLocked ? 'bg-emerald-600 hover:bg-emerald-700 text-white' : 'bg-amber-100 hover:bg-amber-200 text-amber-900'}" data-toggle-lock="${safe(item.id)}" data-locked="${isLocked}">
+                  ${isLocked ? 'Unlock' : 'Lock'}
+                </button>
+                <button class="btn bg-slate-100 hover:bg-slate-200 text-slate-700" data-remove-lock="${safe(item.id)}">
+                  Remove
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('') || '<tr><td colspan="5" class="text-center text-slate-400">No devices added yet.</td></tr>';
+
+      document.querySelectorAll('[data-toggle-lock]').forEach(btn =>
+        btn.addEventListener('click', () => setDeviceLockState(btn.dataset.toggleLock, btn.dataset.locked !== 'true'))
+      );
+      document.querySelectorAll('[data-remove-lock]').forEach(btn =>
+        btn.addEventListener('click', () => removeDeviceLockDoc(btn.dataset.removeLock))
+      );
+    }
+
+    async function setDeviceLockState(deviceId, lockValue) {
+      if (!currentMasterUid || !deviceId) return;
+      const cleanId = String(deviceId).trim().toLowerCase();
+      try {
+        await setDoc(doc(db, 'device_locks', cleanId), {
+          deviceId: cleanId,
+          locked: Boolean(lockValue),
+          updatedAt: serverTimestamp(),
+          updatedBy: currentMasterUid
+        }, { merge: true });
+        showNotice(`Device ${cleanId} ${lockValue ? 'LOCKED' : 'UNLOCKED'}.`, true);
+        await loadAll();
+      } catch (err) {
+        showNotice('Failed to update device lock: ' + (err.code || err.message));
+      }
+    }
+
+    async function removeDeviceLockDoc(deviceId) {
+      if (!currentMasterUid || !deviceId) return;
+      try {
+        await deleteDoc(doc(db, 'device_locks', deviceId));
+        showNotice(`Removed device ${deviceId} from lock list.`, true);
+        await loadAll();
+      } catch (err) {
+        showNotice('Failed to remove device record: ' + (err.code || err.message));
+      }
+    }
+
+    $('device-lock-form').addEventListener('submit', async e => {
+      e.preventDefault();
+      if (!currentMasterUid) return;
+      const cleanId = $('lock-device-id').value.trim().toLowerCase();
+      const note = $('lock-device-note').value.trim();
+      if (!cleanId) return;
+
+      $('add-lock-btn').disabled = true;
+      try {
+        await setDoc(doc(db, 'device_locks', cleanId), {
+          deviceId: cleanId,
+          note,
+          locked: true,
+          updatedAt: serverTimestamp(),
+          updatedBy: currentMasterUid
+        }, { merge: true });
+        $('device-lock-form').reset();
+        showNotice(`Device ${cleanId} locked successfully.`, true);
+        await loadAll();
+      } catch (err) {
+        showNotice('Failed to lock device: ' + (err.code || err.message));
+      } finally {
+        $('add-lock-btn').disabled = false;
+      }
+    });
+
+    async function toggleAgent(uid, wasActive) {
+      if (!currentMasterUid) return;
+      const nextActive = !wasActive;
+      const label = nextActive ? 'Activated' : 'Deactivated';
+      try {
+        await updateDoc(doc(db, 'agents', uid), {
+          active: nextActive,
+          updatedAt: serverTimestamp(),
+          updatedBy: currentMasterUid
+        });
+        showNotice(`Agent account ${label} successfully. Balance and limit remain unchanged.`, true);
+        await loadAll();
+      } catch (err) {
+        showNotice('Failed to update agent status: ' + (err.code || err.message));
+      }
+    }
+
+    async function deleteAgentPermanently(uid, labelText) {
+      if (!currentMasterUid || !uid) return;
+      const confirmed = await showMasterConfirm(
+        `Warning!\n\nPermanently DELETE agent account "${labelText}"?\nThis action cannot be recovered.`,
+        'Permanent Delete Warning',
+        'Delete Permanently',
+        'danger'
+      );
+      if (!confirmed) return;
+
+      try {
+        await deleteDoc(doc(db, 'agents', uid));
+        showNotice(`Agent account (${labelText}) permanently deleted. It cannot be recovered.`, true);
+        await loadAll();
+      } catch (err) {
+        showNotice('Failed to delete agent account. Check Firestore Rules: ' + (err.code || err.message));
+      }
+    }
+
+    $('fund-agent-form').addEventListener('submit', async e => {
+      e.preventDefault();
+      if (!currentMasterUid) return;
+      const uid = $('fund-agent-uid').value;
+      const type = $('fund-type').value;
+      const amount = Number($('fund-amount').value);
+
+      if (!uid) {
+        await showMasterPopup('Please select an Agent first.', 'Agent Required', 'info');
+        return;
+      }
+      if (!Number.isFinite(amount) || amount <= 0) return;
+      const targetAgent = cachedAgents.find(a => a.uid === uid);
+      if (!targetAgent) return;
+
+      if (type === 'deduct' && Number(targetAgent.balance || 0) < amount) {
+        showNotice('Cannot deduct more than the agent current Mob Cash balance.');
+        return;
+      }
+
+      $('fund-agent-btn').disabled = true;
+      $('fund-agent-btn').textContent = 'Updating...';
+
+      try {
+        const agentRef = doc(db, 'agents', uid);
+        if (type === 'add') {
+          await updateDoc(agentRef, { balance: increment(amount), updatedAt: serverTimestamp(), updatedBy: currentMasterUid });
+          await addDoc(collection(db, 'agent_transfers'), {
+            agentUid: uid, type: 'TOPUP', amount, masterUid: currentMasterUid, createdAt: serverTimestamp()
+          });
+          showNotice(`Sent ${money(amount)} Mob Cash to ${targetAgent.email}.`, true);
+        } else if (type === 'deduct') {
+          await updateDoc(agentRef, { balance: increment(-amount), updatedAt: serverTimestamp(), updatedBy: currentMasterUid });
+          await addDoc(collection(db, 'agent_transfers'), {
+            agentUid: uid, type: 'DEDUCT', amount, masterUid: currentMasterUid, createdAt: serverTimestamp()
+          });
+          showNotice(`Deducted ${money(amount)} Mob Cash from ${targetAgent.email}.`, true);
+        } else if (type === 'limit') {
+          await updateDoc(agentRef, { limit: amount, updatedAt: serverTimestamp(), updatedBy: currentMasterUid });
+          showNotice(`Updated limit to ${money(amount)} for ${targetAgent.email}.`, true);
+        }
+        $('fund-agent-form').reset();
+        setSelectedFundAgent('');
+        setFundType('add');
+        $('fund-panel').classList.add('hidden');
+        await loadAll();
+      } catch (err) {
+        showNotice('Failed to update Mob Cash: ' + (err.code || err.message));
+      } finally {
+        $('fund-agent-btn').disabled = false;
+        $('fund-agent-btn').textContent = 'Confirm & Update Mob Cash';
+      }
+    });
+
+    $('create-agent-form').addEventListener('submit', async e => {
+      e.preventDefault();
+      if (!currentMasterUid) return;
+      const email = $('agent-email').value.trim();
+      const password = $('agent-password').value;
+      const epos = $('agent-epos').value.trim();
+      const initialBalance = Number($('agent-initial-balance').value || 0);
+      const limit = Number($('agent-limit').value || 100000);
+
+      $('create-agent-btn').disabled = true;
+      $('create-agent-btn').textContent = 'Creating…';
+      let newUid = null;
+      try {
+        const credential = await createUserWithEmailAndPassword(secondaryAuth, email, password);
+        newUid = credential.user.uid;
+        await setDoc(doc(db, 'agents', newUid), {
+          email,
+          epos,
+          balance: initialBalance,
+          limit,
+          active: true,
+          role: 'agent',
+          createdAt: serverTimestamp(),
+          createdBy: currentMasterUid
+        });
+        await signOut(secondaryAuth);
+        $('create-agent-form').reset();
+        $('create-panel').classList.add('hidden');
+        showNotice(`Created new agent account (${email} | Initial Balance: ${money(initialBalance)})`, true);
+        await loadAll();
+      } catch (err) {
+        if (newUid) showNotice('Auth account created, but failed to save agents document. ' + (err.code || err.message));
+        else showNotice('Failed to create agent account: ' + (err.code || err.message));
+      } finally {
+        try { if (secondaryAuth.currentUser) await signOut(secondaryAuth); } catch (e) {}
+        $('create-agent-btn').disabled = false;
+        $('create-agent-btn').textContent = 'Create Agent Account';
+      }
+    });
+  </script>
 </body>
 </html>
